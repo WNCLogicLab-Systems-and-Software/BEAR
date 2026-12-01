@@ -1,0 +1,170 @@
+crate	version	declared_license	proposed_selection	linux_graph	sha256	evidence
+async-broadcast	0.7.2	MIT OR Apache-2.0	Apache-2.0	True	435a87a52755b8f27fcf321ac4f04b2802e337c8c4872923137471ec39c37532	cached-registry-source
+async-channel	2.5.0	Apache-2.0 OR MIT	Apache-2.0	True	924ed96dd52d1b75e9c1a3e6275715fd320f5f9439fb5a4a11fa51f4221158d2	cached-registry-source
+async-executor	1.14.1	Apache-2.0 OR MIT	Apache-2.0	True	f426a31126c735126297bc5ea7a521263c9faff4f63ca415267ee625651c4f37	cached-registry-source
+async-io	2.6.0	Apache-2.0 OR MIT	Apache-2.0	True	456b8a8feb6f42d237746d4b3e9a178494627745c3c56c6ea55d92ba50d026fc	cached-registry-source
+async-lock	3.4.2	Apache-2.0 OR MIT	Apache-2.0	True	290f7f2596bd5b78a9fec8088ccd89180d7f9f55b94b0576823bbbdc72ee8311	cached-registry-source
+async-process	2.5.0	Apache-2.0 OR MIT	Apache-2.0	True	fc50921ec0055cdd8a16de48773bfeec5c972598674347252c0399676be7da75	cached-registry-source
+async-recursion	1.1.1	MIT OR Apache-2.0	Apache-2.0	True	3b43422f69d8ff38f95f1b2bb76517c91589a924d1559a0e935d7c8ce0274c11	cached-registry-source
+async-signal	0.2.14	Apache-2.0 OR MIT	Apache-2.0	True	52b5aaafa020cf5053a01f2a60e8ff5dccf550f0f77ec54a4e47285ac2bab485	cached-registry-source
+async-task	4.7.1	Apache-2.0 OR MIT	Apache-2.0	True	8b75356056920673b02621b35afd0f7dda9306d03c79a30f5c56c44cf256e3de	cached-registry-source
+async-trait	0.1.92	MIT OR Apache-2.0	Apache-2.0	True	82f6aeea286b8eb4dd3431a1be1b59d290ace00f5bfd8e2a159bc2a05e2c1667	cached-registry-source
+atomic-waker	1.1.2	Apache-2.0 OR MIT	Apache-2.0	True	1505bd5d3d116872e7271a6d4e16d81d0c8570876c8de68093a09ac269d8aac0	cached-registry-source
+autocfg	1.5.1	Apache-2.0 OR MIT	Apache-2.0	True	f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53	cached-registry-source
+base64	0.22.1	MIT OR Apache-2.0	Apache-2.0	True	72b3254f16251a8381aa12e40e3c4d2f0199f8c6508fbecb9d91f575e0fbb8c6	cached-registry-source
+bitflags	2.13.1	MIT OR Apache-2.0	Apache-2.0	True	b588b76d00fde79687d7646a9b5bdf3cc0f655e0bbd080335a95d7e96f3587da	cached-registry-source
+block-buffer	0.10.4	MIT OR Apache-2.0	Apache-2.0	True	3078c7629b62d3f0439517fa394996acacc5cbc91c5a20d8c658e77abd503a71	cached-registry-source
+block-buffer	0.12.1	MIT OR Apache-2.0	Apache-2.0	True	d2f6c7dbe95a6ed67ad9f18e57daf93a2f034c524b99fd2b76d18fdfeb6660aa	cached-registry-source
+blocking	1.7.0	Apache-2.0 OR MIT	Apache-2.0	True	a70e4329df6cb94385eed412ec92375c3cdd8a6e502493d1229b6414e4036dfa	cached-registry-source
+bumpalo	3.20.3	MIT OR Apache-2.0	Apache-2.0	False	72f5acc6cb2ba439de613abc23857ec3d78374d8ed5ac84e9d11336e87da8649	downloaded-registry-source-checksum-verified
+bytes	1.12.1	MIT	MIT	True	fc652a48c352aef3ea3aed32080501cf3ef6ed5da78602a020c991775b0aff04	cached-registry-source
+cfg-if	1.0.4	MIT OR Apache-2.0	Apache-2.0	True	9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801	cached-registry-source
+concurrent-queue	2.5.0	Apache-2.0 OR MIT	Apache-2.0	True	4ca0197aee26d1ae37445ee532fefce43251d24cc7c166799f4d46817f1d3973	cached-registry-source
+cpufeatures	0.2.17	MIT OR Apache-2.0	Apache-2.0	True	59ed5838eebb26a2bb2e58f6d5b5316989ae9d08bab10e0e6d103e656d1b0280	cached-registry-source
+cpufeatures	0.3.1	MIT OR Apache-2.0	Apache-2.0	True	5ca28b0ae3115b884660db4118d803791fd6756b6e88f39c0f3f7859060d7566	cached-registry-source
+crossbeam-utils	0.8.23	MIT OR Apache-2.0	Apache-2.0	True	a31eee39dddec8330830986fcd7625edb5a24ec90ea038215273bbc3adb08ac6	cached-registry-source
+crypto-common	0.1.7	MIT OR Apache-2.0	Apache-2.0	True	78c8292055d1c1df0cce5d180393dc8cce0abec0a7102adb6c7b1eef6016d60a	cached-registry-source
+crypto-common	0.2.2	MIT OR Apache-2.0	Apache-2.0	True	ce6e4c961d6cd6c9a86db418387425e8bdeaf05b3c8bc1411e6dca4c252f1453	cached-registry-source
+curve25519-dalek	5.0.0	BSD-3-Clause	BSD-3-Clause	True	b5eed333089e2e1c1ac8c6c0398e5e2497b4c9926ca6d0365ed1e099afa5bc23	cached-registry-source
+curve25519-dalek-derive	0.1.1	MIT/Apache-2.0	Apache-2.0	True	f46882e17999c6cc590af592290432be3bce0428cb0d5f8b6715e4dc7b383eb3	cached-registry-source
+digest	0.10.7	MIT OR Apache-2.0	Apache-2.0	True	9ed9a281f7bc9b7576e61468ba615a66a5c8cfdff42420a70aa82701a3b1e292	cached-registry-source
+digest	0.11.3	MIT OR Apache-2.0	Apache-2.0	True	f1dd6dbb5841937940781866fa1281a1ff7bd3bf827091440879f9994983d5c2	cached-registry-source
+displaydoc	0.2.7	MIT OR Apache-2.0	Apache-2.0	True	c6232dd377dcc64799954cbd3a9bb882e9cdc1308ccd87b1c098f1fb2eaf82a8	cached-registry-source
+ed25519	3.0.0	Apache-2.0 OR MIT	Apache-2.0	True	29fcf32e6c73d1079f83ab4d782de2d81620346a5f38c6237a86a22f8368980a	cached-registry-source
+ed25519-dalek	3.0.0	BSD-3-Clause	BSD-3-Clause	True	6ebaa1a2bf1290ab3bfe5a7b771d050ebffab2711c19a81691c683a5144a25de	cached-registry-source
+endi	1.1.1	MIT	MIT	True	66b7e2430c6dff6a955451e2cfc438f09cea1965a9d6f87f7e3b90decc014099	cached-registry-source
+enumflags2	0.7.12	MIT OR Apache-2.0	Apache-2.0	True	1027f7680c853e056ebcec683615fb6fbbc07dbaa13b4d5d9442b146ded4ecef	cached-registry-source
+enumflags2_derive	0.7.12	MIT OR Apache-2.0	Apache-2.0	True	67c78a4d8fdf9953a5c9d458f9efe940fd97a0cab0941c075a813ac594733827	cached-registry-source
+equivalent	1.0.2	Apache-2.0 OR MIT	Apache-2.0	True	877a4ace8713b0bcf2a4e7eec82529c029f1d0619886d18145fea96c3ffe5c0f	cached-registry-source
+errno	0.3.14	MIT OR Apache-2.0	Apache-2.0	True	39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb	cached-registry-source
+event-listener	5.4.2	Apache-2.0 OR MIT	Apache-2.0	True	5a23add41df1562121a9393cb065eab5146a1242410f23a644851e90cfd669d2	cached-registry-source
+event-listener-strategy	0.5.4	Apache-2.0 OR MIT	Apache-2.0	True	8be9f3dfaaffdae2972880079a491a1a8bb7cbed0b8dd7a347f668b4150a3b93	cached-registry-source
+fastrand	2.5.0	Apache-2.0 OR MIT	Apache-2.0	True	da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223	cached-registry-source
+fiat-crypto	0.3.0	MIT OR Apache-2.0 OR BSD-1-Clause	Apache-2.0	False	64cd1e32ddd350061ae6edb1b082d7c54915b5c672c389143b9a63403a109f24	downloaded-registry-source-checksum-verified
+form_urlencoded	1.2.3	MIT OR Apache-2.0	Apache-2.0	True	afa489199eaffb1211795df1c6236ce1ad0d41a6fa45250add73e3b02420f06e	cached-registry-source
+futures-channel	0.3.33	MIT OR Apache-2.0	Apache-2.0	True	262590f4fe6afeb0bc83be1daa64e52657fe185690a958af7f3ad0e92085c5ae	cached-registry-source
+futures-core	0.3.33	MIT OR Apache-2.0	Apache-2.0	True	2cd50c473c80f6d7c3670a752354b8e569b1a7cbfdc0419ec88e5edad85e0dc7	cached-registry-source
+futures-io	0.3.33	MIT OR Apache-2.0	Apache-2.0	True	4577ecaa3c4f96589d473f679a71b596316f6641bc350038b962a5daf0085d7a	cached-registry-source
+futures-lite	2.6.1	Apache-2.0 OR MIT	Apache-2.0	True	f78e10609fe0e0b3f4157ffab1876319b5b0db102a2c60dc4626306dc46b44ad	cached-registry-source
+futures-sink	0.3.33	MIT OR Apache-2.0	Apache-2.0	True	e34418ac499d6305c2fb5ad0ed2f6ac998c5f8ca209b4510f7f94242c647e307	cached-registry-source
+futures-task	0.3.33	MIT OR Apache-2.0	Apache-2.0	True	b231ed28831efb4a61a08580c4bc233ec56bc009f4cd8f52da2c3cb97df0c109	cached-registry-source
+futures-util	0.3.33	MIT OR Apache-2.0	Apache-2.0	True	a77a90a256fce34da66415271e30f94ee91c57b04b8a2c042d9cf3220179deaa	cached-registry-source
+generic-array	0.14.7	MIT	MIT	True	85649ca51fd72272d7821adaf274ad91c288277713d9c18820d8499a7ff69e9a	cached-registry-source
+getrandom	0.4.3	MIT OR Apache-2.0	Apache-2.0	True	300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099	cached-registry-source
+hashbrown	0.17.1	MIT OR Apache-2.0	Apache-2.0	True	ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a	cached-registry-source
+hermit-abi	0.5.3	MIT OR Apache-2.0	Apache-2.0	False	e17592d60ebacc7d5e169f4663c5f84f9161cc90328abcfe8456f41e4dfcb284	downloaded-registry-source-checksum-verified
+hex	0.4.3	MIT OR Apache-2.0	Apache-2.0	True	7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70	cached-registry-source
+http	1.5.0	MIT OR Apache-2.0	Apache-2.0	True	918d3568bebf352712bc2ef3d46a8bcf1a75b373be6539de198e9105cbbf9ce0	cached-registry-source
+http-body	1.1.0	MIT	MIT	True	ca2a8f2913ee65f60facd6a5905613afaa448497a0230cc41ce022d93290bc2c	cached-registry-source
+http-body-util	0.1.4	MIT	MIT	True	e9f41fd6a08e4d4ec69df65976da761afd5ad5e58a9d4acb46bd1c953a9e3ff2	cached-registry-source
+httparse	1.10.1	MIT OR Apache-2.0	Apache-2.0	True	6dbf3de79e51f3d586ab4cb9d5c3e2c14aa28ed23d180cf89b4df0454a69cc87	cached-registry-source
+hybrid-array	0.4.15	MIT OR Apache-2.0	Apache-2.0	True	27f864f10dfb56725ce5ce5472bc52252c8f93a4ab86327122cebf62c5f59a17	cached-registry-source
+hyper	1.11.0	MIT	MIT	True	d22053281f852e11534f5198498373cbb59295120a20771d90f7ed1897490a72	cached-registry-source
+hyper-util	0.1.20	MIT	MIT	True	96547c2556ec9d12fb1578c4eaf448b04993e7fb79cbaad930a656880a6bdfa0	cached-registry-source
+icu_collections	2.2.0	Unicode-3.0	Unicode-3.0	True	2984d1cd16c883d7935b9e07e44071dca8d917fd52ecc02c04d5fa0b5a3f191c	cached-registry-source
+icu_locale_core	2.2.0	Unicode-3.0	Unicode-3.0	True	92219b62b3e2b4d88ac5119f8904c10f8f61bf7e95b640d25ba3075e6cac2c29	cached-registry-source
+icu_normalizer	2.2.0	Unicode-3.0	Unicode-3.0	True	c56e5ee99d6e3d33bd91c5d85458b6005a22140021cc324cea84dd0e72cff3b4	cached-registry-source
+icu_normalizer_data	2.2.0	Unicode-3.0	Unicode-3.0	True	da3be0ae77ea334f4da67c12f149704f19f81d1adf7c51cf482943e84a2bad38	cached-registry-source
+icu_properties	2.2.0	Unicode-3.0	Unicode-3.0	True	bee3b67d0ea5c2cca5003417989af8996f8604e34fb9ddf96208a033901e70de	cached-registry-source
+icu_properties_data	2.2.0	Unicode-3.0	Unicode-3.0	True	8e2bbb201e0c04f7b4b3e14382af113e17ba4f63e2c9d2ee626b720cbce54a14	cached-registry-source
+icu_provider	2.2.0	Unicode-3.0	Unicode-3.0	True	139c4cf31c8b5f33d7e199446eff9c1e02decfc2f0eec2c8d71f65befa45b421	cached-registry-source
+idna	1.1.0	MIT OR Apache-2.0	Apache-2.0	True	3b0875f23caa03898994f6ddc501886a45c7d3d62d04d2d90788d47be1b1e4de	cached-registry-source
+idna_adapter	1.2.2	Apache-2.0 OR MIT	Apache-2.0	True	cb68373c0d6620ef8105e855e7745e18b0d00d3bdb07fb532e434244cdb9a714	cached-registry-source
+indexmap	2.14.2	Apache-2.0 OR MIT	Apache-2.0	True	cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855	cached-registry-source
+ipnet	2.12.1	MIT OR Apache-2.0	Apache-2.0	True	6a756c3fac73139e83f14c2d742155dd2b78d3ee56597b419a0579b7bdd6dd78	cached-registry-source
+itoa	1.0.18	MIT OR Apache-2.0	Apache-2.0	True	8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682	cached-registry-source
+js-sys	0.3.103	MIT OR Apache-2.0	Apache-2.0	False	53b44bfcdb3f8d5837a46dae1ca9660a837176eee74a28b229bc626816589102	downloaded-registry-source-checksum-verified
+landlock	0.4.7	MIT OR Apache-2.0	Apache-2.0	True	4cca98e95f35b29d469dade6724c6f96cec9236640f745a0e99b0334ec320ab1	cached-registry-source
+libc	0.2.189	MIT OR Apache-2.0	Apache-2.0	True	3eaf3ede3fee6db1a4c2ee091bf8a8b4dccdc6d17f656fb07896ee72867612f2	cached-registry-source
+linux-raw-sys	0.12.1	Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT	Apache-2.0	True	32a66949e030da00e8c7d4434b251670a91556f4144941d37452769c25d58a53	cached-registry-source
+litemap	0.8.2	Unicode-3.0	Unicode-3.0	True	92daf443525c4cce67b150400bc2316076100ce0b3686209eb8cf3c31612e6f0	cached-registry-source
+log	0.4.33	MIT OR Apache-2.0	Apache-2.0	True	0ceec5bc11778974d1bcb055b18002eba7f4b3518b6a0081b3af5f21666da9ad	cached-registry-source
+memchr	2.8.3	Unlicense OR MIT	MIT	True	cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98	cached-registry-source
+memoffset	0.9.1	MIT	MIT	False	488016bfae457b036d996092f6cb448677611ce4449e970ceaf42695203f218a	downloaded-registry-source-checksum-verified
+mio	1.2.2	MIT	MIT	True	30d65c71f1ce40ab09135ce117d742b9f8a19ff91a41a8b57ed50bc2de59c427	cached-registry-source
+once_cell	1.21.4	MIT OR Apache-2.0	Apache-2.0	True	9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50	cached-registry-source
+ordered-stream	0.2.0	MIT OR Apache-2.0	Apache-2.0	True	9aa2b01e1d916879f73a53d01d1d6cee68adbb31d6d9177a8cfce093cced1d50	cached-registry-source
+parking	2.2.1	Apache-2.0 OR MIT	Apache-2.0	True	f38d5652c16fde515bb1ecef450ab0f6a219d619a7274976324d5e377f7dceba	cached-registry-source
+percent-encoding	2.3.2	MIT OR Apache-2.0	Apache-2.0	True	9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220	cached-registry-source
+pin-project-lite	0.2.17	Apache-2.0 OR MIT	Apache-2.0	True	a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd	cached-registry-source
+piper	0.2.5	MIT OR Apache-2.0	Apache-2.0	True	c835479a4443ded371d6c535cbfd8d31ad92c5d23ae9770a61bc155e4992a3c1	cached-registry-source
+polling	3.11.0	Apache-2.0 OR MIT	Apache-2.0	True	5d0e4f59085d47d8241c88ead0f274e8a0cb551f3625263c05eb8dd897c34218	cached-registry-source
+potential_utf	0.1.5	Unicode-3.0	Unicode-3.0	True	0103b1cef7ec0cf76490e969665504990193874ea05c85ff9bab8b911d0a0564	cached-registry-source
+proc-macro-crate	3.5.0	MIT OR Apache-2.0	Apache-2.0	True	e67ba7e9b2b56446f1d419b1d807906278ffa1a658a8a5d8a39dcb1f5a78614f	cached-registry-source
+proc-macro2	1.0.107	MIT OR Apache-2.0	Apache-2.0	True	985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9	cached-registry-source
+quote	1.0.47	MIT OR Apache-2.0	Apache-2.0	True	1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001	cached-registry-source
+r-efi	6.0.0	MIT OR Apache-2.0 OR LGPL-2.1-or-later	MIT	False	f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf	downloaded-registry-source-checksum-verified
+reqwest	0.13.4	MIT OR Apache-2.0	Apache-2.0	True	219c5811de6525e5416c7d5d53bb656d3afdbc6c5af816e0802bcfa42dbdc1c3	cached-registry-source
+rustc_version	0.4.1	MIT OR Apache-2.0	Apache-2.0	True	cfcb3a22ef46e85b45de6ee7e79d063319ebb6594faafcf1c225ea92ab6e9b92	cached-registry-source
+rustix	1.1.6	Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT	Apache-2.0	True	e5e76742e5294153d4dde1207dbec5bdd81eef6fabdc0d2118babadabfd858aa	cached-registry-source
+rustversion	1.0.23	MIT OR Apache-2.0	Apache-2.0	False	cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f	cached-registry-source
+semver	1.0.28	MIT OR Apache-2.0	Apache-2.0	True	8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd	cached-registry-source
+serde	1.0.229	MIT OR Apache-2.0	Apache-2.0	True	4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba	cached-registry-source
+serde_core	1.0.229	MIT OR Apache-2.0	Apache-2.0	True	67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48	cached-registry-source
+serde_derive	1.0.229	MIT OR Apache-2.0	Apache-2.0	True	e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348	cached-registry-source
+serde_json	1.0.151	MIT OR Apache-2.0	Apache-2.0	True	c841b55ecdae098c80dcae9cf767f6f8a0c2cdb3416bbef72181df4d0fe73f14	cached-registry-source
+serde_repr	0.1.21	MIT OR Apache-2.0	Apache-2.0	True	8d3b1629de253c70a0508c3899572da79ca359fdab27c7920ff00406df418906	cached-registry-source
+sha2	0.10.9	MIT OR Apache-2.0	Apache-2.0	True	a7507d819769d01a365ab707794a4084392c824f54a7a6a7862f8c3d0892b283	cached-registry-source
+sha2	0.11.0	MIT OR Apache-2.0	Apache-2.0	True	446ba717509524cb3f22f17ecc096f10f4822d76ab5c0b9822c5f9c284e825f4	cached-registry-source
+signal-hook-registry	1.4.8	MIT OR Apache-2.0	Apache-2.0	True	c4db69cba1110affc0e9f7bcd48bbf87b3f4fc7c61fc9155afd4c469eb3d6c1b	cached-registry-source
+signature	3.0.0	Apache-2.0 OR MIT	Apache-2.0	True	28d567dcbaf0049cb8ac2608a76cd95ff9e4412e1899d389ee400918ca7537f5	cached-registry-source
+slab	0.4.12	MIT	MIT	True	0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5	cached-registry-source
+smallvec	1.15.2	MIT OR Apache-2.0	Apache-2.0	True	8ed6a63f02c8539c91a8685a86f4099661ba3da017932f6ebbea6de3f0fa7c90	cached-registry-source
+socket2	0.6.5	MIT OR Apache-2.0	Apache-2.0	True	c3d1e2c7f27f8d4cb10542a02c49005dbd6e93095799d6f3be745fae9f8fedd4	cached-registry-source
+stable_deref_trait	1.2.1	MIT OR Apache-2.0	Apache-2.0	True	6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596	cached-registry-source
+subtle	2.6.1	BSD-3-Clause	BSD-3-Clause	True	13c2bddecc57b384dee18652358fb23172facb8a2c51ccc10d74c157bdea3292	cached-registry-source
+syn	2.0.119	MIT OR Apache-2.0	Apache-2.0	True	872831b642d1a07999a962a351ed35b955ea2cfc8f3862091e2a240a84f17297	cached-registry-source
+syn	3.0.3	MIT OR Apache-2.0	Apache-2.0	True	53e9bae58849f64dfa4f5d5ae372c8341f7305f82a3868709269343628b659a3	cached-registry-source
+sync_wrapper	1.0.2	Apache-2.0	Apache-2.0	True	0bf256ce5efdfa370213c1dabab5935a12e49f2c58d15e9eac2870d3b4f27263	cached-registry-source
+synstructure	0.13.2	MIT	MIT	True	728a70f3dbaf5bab7f0c4b1ac8d7ae5ea60a4b5549c8a5914361c99147a709d2	cached-registry-source
+tempfile	3.27.0	MIT OR Apache-2.0	Apache-2.0	False	32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd	cached-registry-source
+thiserror	2.0.20	MIT OR Apache-2.0	Apache-2.0	True	ec86235f5fcc2a73650310756d2ac5b138a5780bbbdfae3eeccec992c435ba4f	cached-registry-source
+thiserror-impl	2.0.20	MIT OR Apache-2.0	Apache-2.0	True	bc04cd3e1236dd4a98afca4569f2deb3f120e5422a4023be2cb683f8486292af	cached-registry-source
+tinystr	0.8.3	Unicode-3.0	Unicode-3.0	True	c8323304221c2a851516f22236c5722a72eaa19749016521d6dff0824447d96d	cached-registry-source
+tokio	1.54.1	MIT	MIT	True	b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3	cached-registry-source
+toml_datetime	1.1.1+spec-1.1.0	MIT OR Apache-2.0	Apache-2.0	True	3165f65f62e28e0115a00b2ebdd37eb6f3b641855f9d636d3cd4103767159ad7	cached-registry-source
+toml_edit	0.25.15+spec-1.1.0	MIT OR Apache-2.0	Apache-2.0	True	1340ea94a5856333492c9064b02c778b191dd2c853778d9609debdcdfea3a614	cached-registry-source
+toml_parser	1.1.3+spec-1.1.0	MIT OR Apache-2.0	Apache-2.0	True	1d38ac1cf9b95face32296c0a3ede1fdc270627c9d9c02a7274dd6d960dc4d56	cached-registry-source
+tower	0.5.3	MIT	MIT	True	ebe5ef63511595f1344e2d5cfa636d973292adc0eec1f0ad45fae9f0851ab1d4	cached-registry-source
+tower-http	0.6.11	MIT	MIT	True	4cfcf7e2740e6fc6d4d688b4ef00650406bb94adf4731e43c096c3a19fe40840	cached-registry-source
+tower-layer	0.3.3	MIT	MIT	True	121c2a6cda46980bb0fcd1647ffaf6cd3fc79a013de288782836f6df9c48780e	cached-registry-source
+tower-service	0.3.3	MIT	MIT	True	8df9b6e13f2d32c91b9bd719c00d1958837bc7dec474d94952798cc8e69eeec3	cached-registry-source
+tracing	0.1.44	MIT	MIT	True	63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100	cached-registry-source
+tracing-attributes	0.1.31	MIT	MIT	True	7490cfa5ec963746568740651ac6781f701c9c5ea257c58e057f3ba8cf69e8da	cached-registry-source
+tracing-core	0.1.36	MIT	MIT	True	db97caf9d906fbde555dd62fa95ddba9eecfd14cb388e4f491a66d74cd5fb79a	cached-registry-source
+try-lock	0.2.5	MIT	MIT	True	e421abadd41a4225275504ea4d6566923418b7f05506fbc9c0fe86ba7396114b	cached-registry-source
+typenum	1.20.1	MIT OR Apache-2.0	Apache-2.0	True	b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20	cached-registry-source
+uds_windows	1.2.1	MIT	MIT	False	f2f6fb2847f6742cd76af783a2a2c49e9375d0a111c7bef6f71cd9e738c72d6e	downloaded-registry-source-checksum-verified
+unicode-ident	1.0.24	(MIT OR Apache-2.0) AND Unicode-3.0	Apache-2.0 AND Unicode-3.0	True	e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75	cached-registry-source
+url	2.5.9	MIT OR Apache-2.0	Apache-2.0	True	f00cd2407bb42c0ef17be88d4cf020f5cceffd121665bac9b8b9493a369b3b1a	cached-registry-source
+utf8_iter	1.0.4	Apache-2.0 OR MIT	Apache-2.0	True	b6c140620e7ffbb22c2dee59cafe6084a59b5ffc27a8859a5f0d494b5d52b6be	cached-registry-source
+uuid	1.26.1	Apache-2.0 OR MIT	Apache-2.0	True	2ef6dac1e96601b4fb3acccccff2139741fcb757cb9a36089bf5be91cfb285ce	cached-registry-source
+version_check	0.9.5	MIT/Apache-2.0	Apache-2.0	True	0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a	cached-registry-source
+want	0.3.1	MIT	MIT	True	bfa7760aed19e106de2c7c0b581b509f2f25d3dacaf737cb82ac61bc6d760b0e	cached-registry-source
+wasi	0.11.1+wasi-snapshot-preview1	Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT	Apache-2.0	False	ccf3ec651a847eb01de73ccad15eb7d99f80485de043efb2f370cd654f4ea44b	downloaded-registry-source-checksum-verified
+wasm-bindgen	0.2.126	MIT OR Apache-2.0	Apache-2.0	False	4b067c0c11094aef6b7a801c1e34a26affafdf3d051dba08456b868789aaf9a4	downloaded-registry-source-checksum-verified
+wasm-bindgen-futures	0.4.76	MIT OR Apache-2.0	Apache-2.0	False	c62df1340f32221cb9c54d6a27b030e3dba64361d4a95bed55f9aacb44da291d	downloaded-registry-source-checksum-verified
+wasm-bindgen-macro	0.2.126	MIT OR Apache-2.0	Apache-2.0	False	167ce5e579f6bcf889c4f7175a8a5a585de84e8ff93976ce393efa5f2837aab1	downloaded-registry-source-checksum-verified
+wasm-bindgen-macro-support	0.2.126	MIT OR Apache-2.0	Apache-2.0	False	f3997c7839262f4ef12cf90b818d6340c18e80f263f1a94bf157d0ec4420380e	downloaded-registry-source-checksum-verified
+wasm-bindgen-shared	0.2.126	MIT OR Apache-2.0	Apache-2.0	False	dc1b4cb0cc549fcf58d7dfc081778139b3d283a081644e833e84682ad71cea24	downloaded-registry-source-checksum-verified
+web-sys	0.3.103	MIT OR Apache-2.0	Apache-2.0	False	8622dcb61c0bcc9fffa6938bed81210af2da9a7e4a1a834b2e37a59b6dfb6141	downloaded-registry-source-checksum-verified
+windows-link	0.2.1	MIT OR Apache-2.0	Apache-2.0	False	f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5	downloaded-registry-source-checksum-verified
+windows-sys	0.61.2	MIT OR Apache-2.0	Apache-2.0	False	ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc	downloaded-registry-source-checksum-verified
+winnow	1.0.4	MIT	MIT	True	23b97319f7b8343df12cc98938e5c3eb436064524c8d2b4e30a1d3a36eecdf81	cached-registry-source
+writeable	0.6.3	Unicode-3.0	Unicode-3.0	True	1ffae5123b2d3fc086436f8834ae3ab053a283cfac8fe0a0b8eaae044768a4c4	cached-registry-source
+yoke	0.8.3	Unicode-3.0	Unicode-3.0	True	709fe23a0424b6a435d82152b1bd3fdfb0833487d5fa90d05d42762a9891fef5	cached-registry-source
+yoke-derive	0.8.2	Unicode-3.0	Unicode-3.0	True	de844c262c8848816172cef550288e7dc6c7b7814b4ee56b3e1553f275f1858e	cached-registry-source
+zbus	5.19.0	MIT	MIT	True	5db4be7c075cb421e4b7ee645541604239bd243ba7c357511f4ff3a74b555907	cached-registry-source
+zbus_macros	5.19.0	MIT	MIT	True	2990635d09ade6df1868f72f8cac69a876a90981e8bd3c40b1be413f8dc88f40	cached-registry-source
+zbus_names	4.3.4	MIT	MIT	True	d8bf88b4a3ff53e883001e0e0115b297a9d53c31b9c1edd2bfdd853e3428624e	cached-registry-source
+zcheapstr	1.1.0	MIT	MIT	True	d1afec51604565183aeb5c54c20aeab286120d4e4460f7f76e3e8bb8c0d99473	cached-registry-source
+zerofrom	0.1.8	Unicode-3.0	Unicode-3.0	True	0ec05a11813ea801ff6d75110ad09cd0824ddba17dfe17128ea0d5f68e6c5272	cached-registry-source
+zerofrom-derive	0.1.7	Unicode-3.0	Unicode-3.0	True	11532158c46691caf0f2593ea8358fed6bbf68a0315e80aae9bd41fbade684a1	cached-registry-source
+zeroize	1.9.0	Apache-2.0 OR MIT	Apache-2.0	True	e13c156562582aa81c60cb29407084cdb54c4164760106ab78e6c5b0858cf64e	cached-registry-source
+zerotrie	0.2.4	Unicode-3.0	Unicode-3.0	True	0f9152d31db0792fa83f70fb2f83148effb5c1f5b8c7686c3459e361d9bc20bf	cached-registry-source
+zerovec	0.11.6	Unicode-3.0	Unicode-3.0	True	90f911cbc359ab6af17377d242225f4d75119aec87ea711a880987b18cd7b239	cached-registry-source
+zerovec-derive	0.11.3	Unicode-3.0	Unicode-3.0	True	625dc425cab0dca6dc3c3319506e6593dcb08a9f387ea3b284dbd52a92c40555	cached-registry-source
+zmij	1.0.23	MIT	MIT	True	29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b	cached-registry-source
+zvariant	5.15.0	MIT	MIT	True	c1d34c27cc6cdd1f458427519dd6b8612f7b7e3f7b9a0b2355d041dda9869147	cached-registry-source
+zvariant_derive	5.15.0	MIT	MIT	True	864155e69b4352db0c7f374917bf45d1e0c8d17659c8b3dbf9795f3673f8c497	cached-registry-source
+zvariant_utils	4.2.0	MIT	MIT	True	bad0294361a320b694a328460dc73add56c306150f5cb6bfafc44446120008a3	cached-registry-source

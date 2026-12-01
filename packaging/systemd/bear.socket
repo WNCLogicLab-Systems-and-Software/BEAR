@@ -1,0 +1,12 @@
+[Unit]
+Description=BEAR Standalone Runtime Socket
+
+[Socket]
+ListenStream=%t/bear/bear.sock
+DirectoryMode=0700
+SocketMode=0600
+Accept=no
+RemoveOnStop=yes
+
+[Install]
+WantedBy=sockets.target

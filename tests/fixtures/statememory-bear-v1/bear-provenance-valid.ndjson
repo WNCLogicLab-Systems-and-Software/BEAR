@@ -1,0 +1,1 @@
+{"protocol":"bear-provenance","schema_version":1,"event_id":"bear-fixture-1","origin":"bear","occurred_at":"2026-08-19T19:00:02Z","category":"operating-profile","event_type":"profile.activated","subject":"BEAR","details":{"previous_profile":"balanced","profile":"performance","activation":"manual"}}

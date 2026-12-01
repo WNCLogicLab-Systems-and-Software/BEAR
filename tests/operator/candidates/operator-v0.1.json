@@ -1,0 +1,41 @@
+{
+  "candidate_set": "operator-v0.1",
+  "candidates": [
+    {
+      "id": "qwen3-0.6b",
+      "role": "base-control",
+      "size_class": "0.6B",
+      "source_model": "Qwen3 0.6B",
+      "ollama_model": "qwen3:0.6b",
+      "source_url": "https://ollama.com/library/qwen3",
+      "availability": "probe"
+    },
+    {
+      "id": "shellper-0.6b",
+      "role": "linux-shell-specialist",
+      "size_class": "0.6B",
+      "source_model": "Distil-Qwen3-0.6B-SHELLper",
+      "ollama_model": "distil-qwen3-0.6b-SHELLper",
+      "source_url": "https://huggingface.co/distil-labs/distil-qwen3-0.6b-SHELLper",
+      "availability": "probe"
+    },
+    {
+      "id": "qwen3-1.7b",
+      "role": "larger-control",
+      "size_class": "1.7B",
+      "source_model": "Qwen3 1.7B",
+      "ollama_model": "qwen3:1.7b",
+      "source_url": "https://ollama.com/library/qwen3",
+      "availability": "probe"
+    },
+    {
+      "id": "terminal-lego-qwen3-8b",
+      "role": "heavy-control",
+      "size_class": "8B",
+      "source_model": "Terminal-Lego-Qwen3-8B",
+      "ollama_model": "Terminal-Lego-Qwen3-8B",
+      "source_url": "https://huggingface.co/SWE-Lego/Terminal-Lego-Qwen3-8B",
+      "availability": "probe"
+    }
+  ]
+}

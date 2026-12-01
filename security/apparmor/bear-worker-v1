@@ -1,0 +1,119 @@
+#include <tunables/global>
+
+# BEAR strict worker outer envelope.
+#
+# This profile is repository-owned policy. It is installed only through an
+# explicit trusted host setup step; runtime code never loads or replaces it.
+# systemd attaches it with AppArmorProfile=bear-worker-v1, and Landlock then
+# narrows filesystem authority inside the capsule.
+
+profile bear-worker-v1 flags=(attach_disconnected,mediate_deleted) {
+  # The worker receives an empty Linux capability set from systemd. Keep an
+  # independent MAC-level ceiling so a compromised worker cannot regain one.
+  deny capability,
+
+  # The strict profile is physically offline and may not create host-facing
+  # network authority. Anonymous Unix sockets remain available for local
+  # process coordination and the supervisor's inherited control socket.
+  deny network,
+  deny dbus bus=session,
+  deny dbus bus=system,
+  unix (create, send, receive, getattr, setattr, setopt, getopt, shutdown) addr=none,
+
+  # Namespace/mount escalation and cross-process inspection are never worker
+  # operations. systemd seccomp and namespace controls provide independent
+  # enforcement for the same boundary.
+  deny mount,
+  deny remount,
+  deny umount,
+  deny pivot_root,
+  deny ptrace (trace, read),
+
+  # The supervisor and its descendants inherit this profile. Signals are
+  # limited to the same confinement domain, plus receiving lifecycle signals
+  # from the unconfined systemd/user-manager side.
+  signal (send, receive) peer=bear-worker-v1,
+  signal (receive) peer=unconfined,
+
+  # Private capsule workspace: writable and executable, but execution always
+  # inherits bear-worker-v1 (ix), never ux/Ux or an unconfined fallback.
+  /workspace/ rw,
+  /workspace/** rwklm,
+  /workspace/** ix,
+
+  # Runtime/toolchain files are read/execute only. Landlock and systemd also
+  # bind/protect these paths read-only.
+  /usr/ r,
+  /usr/** r,
+  /usr/** m,
+  /usr/** ix,
+
+  /bin/ r,
+  /bin/** r,
+  /bin/** m,
+  /bin/** ix,
+
+  /lib/ r,
+  /lib/** r,
+  /lib/** m,
+  /lib/** ix,
+
+  /lib64/ r,
+  /lib64/** r,
+  /lib64/** m,
+  /lib64/** ix,
+
+  /etc/ r,
+  /etc/** r,
+
+  # Kernel/process facts required by the trusted supervisor readiness checks.
+  # systemd ProtectProc= and the private PID namespace further narrow visibility.
+  /proc/ r,
+  /proc/** r,
+  deny /proc/sys/** w,
+
+  /sys/ r,
+  /sys/** r,
+  deny /sys/** w,
+
+  # Minimal device access for ordinary runtimes. Host devices are additionally
+  # hidden by PrivateDevices=yes.
+  /dev/null rw,
+  /dev/zero rw,
+  /dev/random r,
+  /dev/urandom r,
+
+  # PrivateTmp=yes ensures these names resolve inside the capsule's private
+  # temporary filesystem rather than the host's /tmp.
+  /tmp/ rw,
+  /tmp/** rwklm,
+  /tmp/** ix,
+
+  # Explicit high-value host boundaries. These denies intentionally overlap
+  # with systemd masking and Landlock so profile regressions remain visible.
+  deny /home/** rwklm,
+  deny /home/** x,
+  deny /root/** rwklm,
+  deny /root/** x,
+  deny /run/user/** rwklm,
+  deny /run/user/** x,
+
+  deny /var/lib/workbenchos/** rwklm,
+  deny /var/lib/workbenchos/** x,
+  deny /var/lib/bear/** rwklm,
+  deny /var/lib/bear/** x,
+  deny /run/workbenchos/** rwklm,
+  deny /run/workbenchos/** x,
+  deny /run/bear/** rwklm,
+  deny /run/bear/** x,
+
+  # Credentials and host-control sockets remain inaccessible even if another
+  # outer layer is accidentally relaxed.
+  deny /etc/shadow r,
+  deny /etc/gshadow r,
+  deny /etc/ssh/** r,
+  deny /run/docker.sock rw,
+  deny /var/run/docker.sock rw,
+  deny /run/containerd/** rw,
+  deny /run/podman/** rw,
+}

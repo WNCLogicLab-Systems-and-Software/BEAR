@@ -1,0 +1,1 @@
+{"protocol":"bear-provenance","schema_version":1,"event_id":"bear-window-focus-fixture-1","origin":"bear","occurred_at":"2026-09-24T23:00:00Z","category":"user-action","event_type":"window.focus","subject":"org.kde.konsole","details":{"application":"org.kde.konsole","window_id":"12345678-1234-1234-1234-123456789abc","outcome":"succeeded","authority":"explicit-user-request"}}

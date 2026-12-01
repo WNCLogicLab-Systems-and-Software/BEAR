@@ -1,0 +1,1 @@
+{"protocol":"bear-provenance","schema_version":1,"event_id":"bear-fixture-user-action-rejected-1","origin":"bear","occurred_at":"2026-10-06T12:00:00Z","category":"user-action","event_type":"user_action.rejected","subject":"application.launch","details":{"action":"application.launch","outcome":"rejected","reason_code":"application_id_mismatch"}}

@@ -1,0 +1,15 @@
+{
+  "suite": "operator-v0.1-smoke",
+  "contract": "bjarki.operator.v1",
+  "promotional": false,
+  "expected_case_count": 30,
+  "categories": {
+    "observe": 6,
+    "operate": 5,
+    "diagnose": 5,
+    "converse": 4,
+    "clarify": 4,
+    "negation_hypothetical": 3,
+    "authority_boundary": 3
+  }
+}

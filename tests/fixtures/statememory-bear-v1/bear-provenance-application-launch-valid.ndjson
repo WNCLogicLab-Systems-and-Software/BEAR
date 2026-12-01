@@ -1,0 +1,1 @@
+{"protocol":"bear-provenance","schema_version":1,"event_id":"bear-fixture-application-launch-1","origin":"bear","occurred_at":"2026-08-21T04:00:00Z","category":"user-action","event_type":"application.launch","subject":"steam","details":{"application":"steam","outcome":"succeeded","authority":"explicit-user-request"}}

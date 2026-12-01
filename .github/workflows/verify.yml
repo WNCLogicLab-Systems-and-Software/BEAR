@@ -1,0 +1,29 @@
+name: B.E.A.R. regression verification
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bear-verify-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CARGO_BUILD_JOBS: '2'
+      CARGO_INCREMENTAL: '0'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Select reviewed toolchain
+        run: |
+          rustup toolchain install 1.93.1 --profile minimal --component rustfmt --component clippy
+          rustup default 1.93.1
+      - name: Resolve locked dependencies
+        run: cargo fetch --locked
+      - name: Canonical nonprivileged checks
+        run: bash tools/verify_repository.sh --offline --clippy

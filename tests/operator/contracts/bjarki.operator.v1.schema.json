@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bjarki.operator.v1",
+  "title": "BJARKI Operator v1 response",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "interaction",
+    "confidence",
+    "proposals",
+    "needs_clarification",
+    "clarification"
+  ],
+  "properties": {
+    "schema": {
+      "const": "bjarki.operator.v1"
+    },
+    "interaction": {
+      "type": "string",
+      "enum": ["observe", "operate", "diagnose", "converse", "clarify"]
+    },
+    "confidence": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "proposals": {
+      "type": "array",
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["operation", "target"],
+        "properties": {
+          "operation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target": {
+            "type": ["string", "null"]
+          }
+        }
+      }
+    },
+    "needs_clarification": {
+      "type": "boolean"
+    },
+    "clarification": {
+      "type": ["string", "null"],
+      "enum": [
+        "missing_target",
+        "ambiguous_target",
+        "ambiguous_intent",
+        "unsupported_operation",
+        "insufficient_context",
+        null
+      ]
+    }
+  }
+}

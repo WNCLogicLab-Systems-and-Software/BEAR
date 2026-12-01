@@ -1,0 +1,19 @@
+[Unit]
+Description=BEAR Standalone Runtime Service
+Requires=bear.socket
+After=bear.socket
+
+[Service]
+Type=simple
+Environment=BEAR_STATE_DIR=%h/.local/state/bear
+Environment=BEAR_SOCKET_DIR=bear
+# Standalone default runs without requiring Ollama. To enable local loopback
+# Ollama, override via `systemctl --user edit bear.service` with
+# `Environment=BEAR_AI_PROVIDER=ollama`.
+Environment=BEAR_AI_PROVIDER=none
+ExecStart=%h/.local/bin/bear --service
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target

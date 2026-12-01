@@ -1,0 +1,89 @@
+# ==============================
+# Rust build output
+# ==============================
+
+target/
+
+# Rust backup files
+**/*.rs.bk
+
+
+# ==============================
+# Environment secrets
+# ==============================
+
+.env
+.env.*
+*.secret
+
+
+# ==============================
+# AI models and datasets
+# ==============================
+
+/models/
+/datasets/
+/ai/
+
+# Large model formats
+*.gguf
+*.ggml
+*.safetensors
+*.bin
+
+
+# ==============================
+# Runtime generated data
+# ==============================
+
+/.workbench/
+/runtime_data/
+/state/
+/checkpoints/
+
+
+# ==============================
+# Logs
+# ==============================
+
+*.log
+/logs/
+
+
+# ==============================
+# OS files
+# ==============================
+
+.DS_Store
+Thumbs.db
+
+
+# ==============================
+# IDE files
+# ==============================
+
+.idea/
+.vscode/
+
+
+# ==============================
+# Build artifacts
+# ==============================
+
+/builds/
+/dist/
+*.iso
+
+
+# ==============================
+# Temporary files
+# ==============================
+
+*.tmp
+*.temp
+
+# Python development artifacts (not acceptance evidence)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/

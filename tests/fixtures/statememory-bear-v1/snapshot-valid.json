@@ -1,0 +1,77 @@
+{
+  "protocol": "logiclab-statememory",
+  "schema_version": 1,
+  "snapshot_id": "snap-42",
+  "revision": 42,
+  "generated_at": "2026-08-19T19:00:00Z",
+  "coverage": {
+    "git": {
+      "delivery_mode": "live_watched",
+      "coverage_status": "healthy",
+      "last_success_at": "2026-08-19T19:00:00Z"
+    },
+    "runtimes": {
+      "delivery_mode": "periodic",
+      "coverage_status": "healthy",
+      "last_success_at": "2026-08-19T18:55:00Z"
+    }
+  },
+  "states": {
+    "system": [],
+    "software": [],
+    "runtimes": [
+      {
+        "subject": "node@22.24.0",
+        "observed_at": "2026-08-19T18:55:00Z",
+        "source": "statememory",
+        "confidence": "direct",
+        "delivery_mode": "periodic",
+        "state": {
+          "name": "node",
+          "version": "22.24.0",
+          "executable_path": "/home/tester/.nvm/versions/node/v22.24.0/bin/node",
+          "real_path": "/home/tester/.nvm/versions/node/v22.24.0/bin/node",
+          "manager": "nvm",
+          "source": "nvm",
+          "scope": "user",
+          "project": null,
+          "active_on_path": true
+        }
+      }
+    ],
+    "projects": [
+      {
+        "subject": "WorkbenchOS",
+        "observed_at": "2026-08-19T19:00:00Z",
+        "source": "statememory",
+        "confidence": "direct",
+        "delivery_mode": "live_watched",
+        "state": {
+          "name": "WorkbenchOS",
+          "path": "/home/tester/Projects/WorkbenchOS",
+          "types": [
+            "rust"
+          ]
+        }
+      }
+    ],
+    "git": [
+      {
+        "subject": "WorkbenchOS",
+        "observed_at": "2026-08-19T19:00:00Z",
+        "source": "statememory",
+        "confidence": "direct",
+        "delivery_mode": "live_watched",
+        "state": {
+          "is_repo": true,
+          "branch": "design/statememory-bear-provenance-integration",
+          "head": "0123456789abcdef0123456789abcdef01234567",
+          "last_commit_at": "2026-08-19T18:59:00Z",
+          "remote": "https://example.invalid/example/project",
+          "dirty": false
+        }
+      }
+    ],
+    "environments": []
+  }
+}

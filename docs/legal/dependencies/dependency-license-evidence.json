@@ -1,0 +1,3250 @@
+{
+  "generated": "2026-11-28T08:10:06.449722Z",
+  "components": [
+    {
+      "name": "async-broadcast",
+      "version": "0.7.2",
+      "checksum": "435a87a52755b8f27fcf321ac4f04b2802e337c8c4872923137471ec39c37532",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/async-broadcast",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/async-broadcast/async-broadcast-0.7.2.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/async-broadcast-0.7.2/LICENSE-MIT",
+          "sha256": "24e5860bf589d8501643e6ea51ffb3df66db2867492b09033d486183efbfa970"
+        },
+        {
+          "file": "third-party-license-texts/async-broadcast-0.7.2/LICENSE-APACHE",
+          "sha256": "e4705ddab847449a2cdcb3c88b005ea10330aa249d9148ca2eef9c84c5d29895"
+        }
+      ]
+    },
+    {
+      "name": "async-channel",
+      "version": "2.5.0",
+      "checksum": "924ed96dd52d1b75e9c1a3e6275715fd320f5f9439fb5a4a11fa51f4221158d2",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/async-channel",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/async-channel/async-channel-2.5.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/async-channel-2.5.0/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/async-channel-2.5.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "async-executor",
+      "version": "1.14.1",
+      "checksum": "f426a31126c735126297bc5ea7a521263c9faff4f63ca415267ee625651c4f37",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/async-executor",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/async-executor/async-executor-1.14.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/async-executor-1.14.1/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/async-executor-1.14.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "async-io",
+      "version": "2.6.0",
+      "checksum": "456b8a8feb6f42d237746d4b3e9a178494627745c3c56c6ea55d92ba50d026fc",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/async-io",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/async-io/async-io-2.6.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/async-io-2.6.0/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/async-io-2.6.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "async-lock",
+      "version": "3.4.2",
+      "checksum": "290f7f2596bd5b78a9fec8088ccd89180d7f9f55b94b0576823bbbdc72ee8311",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/async-lock",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/async-lock/async-lock-3.4.2.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/async-lock-3.4.2/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/async-lock-3.4.2/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "async-process",
+      "version": "2.5.0",
+      "checksum": "fc50921ec0055cdd8a16de48773bfeec5c972598674347252c0399676be7da75",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/async-process",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/async-process/async-process-2.5.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/async-process-2.5.0/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/async-process-2.5.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "async-recursion",
+      "version": "1.1.1",
+      "checksum": "3b43422f69d8ff38f95f1b2bb76517c91589a924d1559a0e935d7c8ce0274c11",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/dcchut/async-recursion",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/async-recursion/async-recursion-1.1.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/async-recursion-1.1.1/LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        },
+        {
+          "file": "third-party-license-texts/async-recursion-1.1.1/LICENSE-APACHE",
+          "sha256": "769f80b5bcb42ed0af4e4d2fd74e1ac9bf843cb80c5a29219d1ef3544428a6bb"
+        }
+      ]
+    },
+    {
+      "name": "async-signal",
+      "version": "0.2.14",
+      "checksum": "52b5aaafa020cf5053a01f2a60e8ff5dccf550f0f77ec54a4e47285ac2bab485",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/async-signal",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/async-signal/async-signal-0.2.14.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/async-signal-0.2.14/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/async-signal-0.2.14/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "async-task",
+      "version": "4.7.1",
+      "checksum": "8b75356056920673b02621b35afd0f7dda9306d03c79a30f5c56c44cf256e3de",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/async-task",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/async-task/async-task-4.7.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/async-task-4.7.1/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/async-task-4.7.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "async-trait",
+      "version": "0.1.92",
+      "checksum": "82f6aeea286b8eb4dd3431a1be1b59d290ace00f5bfd8e2a159bc2a05e2c1667",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/dtolnay/async-trait",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/async-trait/async-trait-0.1.92.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/async-trait-0.1.92/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/async-trait-0.1.92/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "name": "atomic-waker",
+      "version": "1.1.2",
+      "checksum": "1505bd5d3d116872e7271a6d4e16d81d0c8570876c8de68093a09ac269d8aac0",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/atomic-waker",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/atomic-waker/atomic-waker-1.1.2.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/atomic-waker-1.1.2/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/atomic-waker-1.1.2/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "file": "third-party-license-texts/atomic-waker-1.1.2/LICENSE-THIRD-PARTY",
+          "sha256": "6226d0632e2e1a80c23597e964da9812ae193c535fe058154afb034e94167aa5"
+        }
+      ]
+    },
+    {
+      "name": "autocfg",
+      "version": "1.5.1",
+      "checksum": "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/cuviper/autocfg",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/autocfg/autocfg-1.5.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/autocfg-1.5.1/LICENSE-MIT",
+          "sha256": "27995d58ad5c1145c1a8cd86244ce844886958a35eb2b78c6b772748669999ac"
+        },
+        {
+          "file": "third-party-license-texts/autocfg-1.5.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "base64",
+      "version": "0.22.1",
+      "checksum": "72b3254f16251a8381aa12e40e3c4d2f0199f8c6508fbecb9d91f575e0fbb8c6",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/marshallpierce/rust-base64",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/base64/base64-0.22.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/base64-0.22.1/LICENSE-MIT",
+          "sha256": "0dd882e53de11566d50f8e8e2d5a651bcf3fabee4987d70f306233cf39094ba7"
+        },
+        {
+          "file": "third-party-license-texts/base64-0.22.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "bitflags",
+      "version": "2.13.1",
+      "checksum": "b588b76d00fde79687d7646a9b5bdf3cc0f655e0bbd080335a95d7e96f3587da",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/bitflags/bitflags",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/bitflags/bitflags-2.13.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/bitflags-2.13.1/LICENSE-MIT",
+          "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+        },
+        {
+          "file": "third-party-license-texts/bitflags-2.13.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "block-buffer",
+      "version": "0.10.4",
+      "checksum": "3078c7629b62d3f0439517fa394996acacc5cbc91c5a20d8c658e77abd503a71",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/RustCrypto/utils",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/block-buffer/block-buffer-0.10.4.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/block-buffer-0.10.4/LICENSE-MIT",
+          "sha256": "d5c22aa3118d240e877ad41c5d9fa232f9c77d757d4aac0c2f943afc0a95e0ef"
+        },
+        {
+          "file": "third-party-license-texts/block-buffer-0.10.4/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        }
+      ]
+    },
+    {
+      "name": "block-buffer",
+      "version": "0.12.1",
+      "checksum": "d2f6c7dbe95a6ed67ad9f18e57daf93a2f034c524b99fd2b76d18fdfeb6660aa",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/RustCrypto/utils",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/block-buffer/block-buffer-0.12.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/block-buffer-0.12.1/LICENSE-MIT",
+          "sha256": "98181e7249d0c01737645ec982499ce99a0f07eb8f7d625b8840d799d10dbc01"
+        },
+        {
+          "file": "third-party-license-texts/block-buffer-0.12.1/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        }
+      ]
+    },
+    {
+      "name": "blocking",
+      "version": "1.7.0",
+      "checksum": "a70e4329df6cb94385eed412ec92375c3cdd8a6e502493d1229b6414e4036dfa",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/blocking",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/blocking/blocking-1.7.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/blocking-1.7.0/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/blocking-1.7.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "bumpalo",
+      "version": "3.20.3",
+      "checksum": "72f5acc6cb2ba439de613abc23857ec3d78374d8ed5ac84e9d11336e87da8649",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/fitzgen/bumpalo",
+      "source_evidence": "downloaded-registry-source-checksum-verified",
+      "download_url": "https://static.crates.io/crates/bumpalo/bumpalo-3.20.3.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/bumpalo-3.20.3/LICENSE-MIT",
+          "sha256": "65f94e99ddaf4f5d1782a6dae23f35d4293a9a01444a13135a6887017d353cee"
+        },
+        {
+          "file": "third-party-license-texts/bumpalo-3.20.3/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "bytes",
+      "version": "1.12.1",
+      "checksum": "fc652a48c352aef3ea3aed32080501cf3ef6ed5da78602a020c991775b0aff04",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/tokio-rs/bytes",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/bytes/bytes-1.12.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/bytes-1.12.1/LICENSE",
+          "sha256": "45f522cacecb1023856e46df79ca625dfc550c94910078bd8aec6e02880b3d42"
+        }
+      ]
+    },
+    {
+      "name": "cfg-if",
+      "version": "1.0.4",
+      "checksum": "9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/rust-lang/cfg-if",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/cfg-if/cfg-if-1.0.4.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/cfg-if-1.0.4/LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        },
+        {
+          "file": "third-party-license-texts/cfg-if-1.0.4/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "concurrent-queue",
+      "version": "2.5.0",
+      "checksum": "4ca0197aee26d1ae37445ee532fefce43251d24cc7c166799f4d46817f1d3973",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/concurrent-queue",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/concurrent-queue/concurrent-queue-2.5.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/concurrent-queue-2.5.0/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/concurrent-queue-2.5.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "cpufeatures",
+      "version": "0.2.17",
+      "checksum": "59ed5838eebb26a2bb2e58f6d5b5316989ae9d08bab10e0e6d103e656d1b0280",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/RustCrypto/utils",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/cpufeatures/cpufeatures-0.2.17.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/cpufeatures-0.2.17/LICENSE-MIT",
+          "sha256": "ae9baa7beea910273c2f384c2a6b721fb7bd02bda3436074a1072e4ee689f985"
+        },
+        {
+          "file": "third-party-license-texts/cpufeatures-0.2.17/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        }
+      ]
+    },
+    {
+      "name": "cpufeatures",
+      "version": "0.3.1",
+      "checksum": "5ca28b0ae3115b884660db4118d803791fd6756b6e88f39c0f3f7859060d7566",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/RustCrypto/utils",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/cpufeatures/cpufeatures-0.3.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/cpufeatures-0.3.1/LICENSE-MIT",
+          "sha256": "73b9dc2e79c7308998dd30296e073aefaefb944a68fb89aa412c23c0edcabcaa"
+        },
+        {
+          "file": "third-party-license-texts/cpufeatures-0.3.1/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        }
+      ]
+    },
+    {
+      "name": "crossbeam-utils",
+      "version": "0.8.23",
+      "checksum": "a31eee39dddec8330830986fcd7625edb5a24ec90ea038215273bbc3adb08ac6",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/crossbeam-rs/crossbeam",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/crossbeam-utils/crossbeam-utils-0.8.23.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/crossbeam-utils-0.8.23/LICENSE-MIT",
+          "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab"
+        },
+        {
+          "file": "third-party-license-texts/crossbeam-utils-0.8.23/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "crypto-common",
+      "version": "0.1.7",
+      "checksum": "78c8292055d1c1df0cce5d180393dc8cce0abec0a7102adb6c7b1eef6016d60a",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/RustCrypto/traits",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/crypto-common/crypto-common-0.1.7.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/crypto-common-0.1.7/LICENSE-MIT",
+          "sha256": "3521672491a3479422d5fe1aca6645dd2984090f85da6e5205abfb18fb7a6897"
+        },
+        {
+          "file": "third-party-license-texts/crypto-common-0.1.7/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        }
+      ]
+    },
+    {
+      "name": "crypto-common",
+      "version": "0.2.2",
+      "checksum": "ce6e4c961d6cd6c9a86db418387425e8bdeaf05b3c8bc1411e6dca4c252f1453",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/RustCrypto/traits",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/crypto-common/crypto-common-0.2.2.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/crypto-common-0.2.2/LICENSE-MIT",
+          "sha256": "d2e7ec5355c96eeade56b09187ceb48a6a30299da3ce7531a66d3d11405ab963"
+        },
+        {
+          "file": "third-party-license-texts/crypto-common-0.2.2/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        }
+      ]
+    },
+    {
+      "name": "curve25519-dalek",
+      "version": "5.0.0",
+      "checksum": "b5eed333089e2e1c1ac8c6c0398e5e2497b4c9926ca6d0365ed1e099afa5bc23",
+      "license": "BSD-3-Clause",
+      "license_file": null,
+      "repository": "https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/curve25519-dalek/curve25519-dalek-5.0.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/curve25519-dalek-5.0.0/LICENSE",
+          "sha256": "403c53069750101aeb9df7e15f127056ceaf7e4e92d0b919a1f4c084afd5f1d4"
+        },
+        {
+          "file": "third-party-license-texts/curve25519-dalek-5.0.0/ACKNOWLEDGEMENTS.md",
+          "sha256": "32e1c1a46afc28f996f7c3d83337f6b15669f56bbd4378f6a8942026563214df",
+          "supplemental_review": "03J-C locked-archive byte verification; not legal clearance"
+        }
+      ]
+    },
+    {
+      "name": "curve25519-dalek-derive",
+      "version": "0.1.1",
+      "checksum": "f46882e17999c6cc590af592290432be3bce0428cb0d5f8b6715e4dc7b383eb3",
+      "license": "MIT/Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/dalek-cryptography/curve25519-dalek",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/curve25519-dalek-derive/curve25519-dalek-derive-0.1.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/curve25519-dalek-derive-0.1.1/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/curve25519-dalek-derive-0.1.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "digest",
+      "version": "0.10.7",
+      "checksum": "9ed9a281f7bc9b7576e61468ba615a66a5c8cfdff42420a70aa82701a3b1e292",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/RustCrypto/traits",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/digest/digest-0.10.7.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/digest-0.10.7/LICENSE-MIT",
+          "sha256": "9e0dfd2dd4173a530e238cb6adb37aa78c34c6bc7444e0e10c1ab5d8881f63ba"
+        },
+        {
+          "file": "third-party-license-texts/digest-0.10.7/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        }
+      ]
+    },
+    {
+      "name": "digest",
+      "version": "0.11.3",
+      "checksum": "f1dd6dbb5841937940781866fa1281a1ff7bd3bf827091440879f9994983d5c2",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/RustCrypto/traits",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/digest/digest-0.11.3.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/digest-0.11.3/LICENSE-MIT",
+          "sha256": "af59cea35d7f5e2777a713b8d155d65efa2c339eb43f3c14e868c6ac8506edad"
+        },
+        {
+          "file": "third-party-license-texts/digest-0.11.3/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        }
+      ]
+    },
+    {
+      "name": "displaydoc",
+      "version": "0.2.7",
+      "checksum": "c6232dd377dcc64799954cbd3a9bb882e9cdc1308ccd87b1c098f1fb2eaf82a8",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/yaahc/displaydoc",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/displaydoc/displaydoc-0.2.7.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/displaydoc-0.2.7/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/displaydoc-0.2.7/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "ed25519",
+      "version": "3.0.0",
+      "checksum": "29fcf32e6c73d1079f83ab4d782de2d81620346a5f38c6237a86a22f8368980a",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/RustCrypto/signatures",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/ed25519/ed25519-3.0.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/ed25519-3.0.0/LICENSE-MIT",
+          "sha256": "9aa4f92bfcde293ebeca9e2379fa18d1d61f000977da144c7b74c2986c9b6466"
+        },
+        {
+          "file": "third-party-license-texts/ed25519-3.0.0/LICENSE-APACHE",
+          "sha256": "78779d420019e6b4630376af8e86b6b335ee8a2f89ede6e0411e0469a326aaa4"
+        }
+      ]
+    },
+    {
+      "name": "ed25519-dalek",
+      "version": "3.0.0",
+      "checksum": "6ebaa1a2bf1290ab3bfe5a7b771d050ebffab2711c19a81691c683a5144a25de",
+      "license": "BSD-3-Clause",
+      "license_file": null,
+      "repository": "https://github.com/dalek-cryptography/curve25519-dalek/tree/main/ed25519-dalek",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/ed25519-dalek/ed25519-dalek-3.0.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/ed25519-dalek-3.0.0/LICENSE",
+          "sha256": "7a313964a6e050794d2ad57f4863c11f6bbe055c0ae6ce2cf3b9fc45150bada3"
+        }
+      ]
+    },
+    {
+      "name": "endi",
+      "version": "1.1.1",
+      "checksum": "66b7e2430c6dff6a955451e2cfc438f09cea1965a9d6f87f7e3b90decc014099",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/zeenix/endi",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/endi/endi-1.1.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/endi-1.1.1/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "enumflags2",
+      "version": "0.7.12",
+      "checksum": "1027f7680c853e056ebcec683615fb6fbbc07dbaa13b4d5d9442b146ded4ecef",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/meithecatte/enumflags2",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/enumflags2/enumflags2-0.7.12.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/enumflags2-0.7.12/LICENSE-MIT",
+          "sha256": "2e3edd2716fb15616e867bd53f724f0906732242e9ae76bb1faad1d88f7eeebd"
+        },
+        {
+          "file": "third-party-license-texts/enumflags2-0.7.12/LICENSE-APACHE",
+          "sha256": "41ba8a366e4129d0b7551f8b98211f59635b2e30c0a3c7845e828e2a7ce42064"
+        }
+      ]
+    },
+    {
+      "name": "enumflags2_derive",
+      "version": "0.7.12",
+      "checksum": "67c78a4d8fdf9953a5c9d458f9efe940fd97a0cab0941c075a813ac594733827",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/meithecatte/enumflags2",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/enumflags2_derive/enumflags2_derive-0.7.12.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/enumflags2_derive-0.7.12/LICENSE-MIT",
+          "sha256": "d13669f0eaff9b7015bff0d8637297213b53d9f239826636c07a15633acf7052"
+        },
+        {
+          "file": "third-party-license-texts/enumflags2_derive-0.7.12/LICENSE-APACHE",
+          "sha256": "68d7c3ae5b131ec533fb33a9fd63753eb82fac77d7597bb5058a5af07adf9f06"
+        }
+      ]
+    },
+    {
+      "name": "equivalent",
+      "version": "1.0.2",
+      "checksum": "877a4ace8713b0bcf2a4e7eec82529c029f1d0619886d18145fea96c3ffe5c0f",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/indexmap-rs/equivalent",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/equivalent/equivalent-1.0.2.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/equivalent-1.0.2/LICENSE-MIT",
+          "sha256": "7365cc8878a1d7ce155a58c4ca09c3d7a6be413efa5334a80ea842912b669349"
+        },
+        {
+          "file": "third-party-license-texts/equivalent-1.0.2/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "errno",
+      "version": "0.3.14",
+      "checksum": "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/lambda-fairy/rust-errno",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/errno/errno-0.3.14.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/errno-0.3.14/LICENSE-MIT",
+          "sha256": "8764a597675778ddfd4e25f81b08a05dbcf089ac05662df7613fe67f150e3aa2"
+        },
+        {
+          "file": "third-party-license-texts/errno-0.3.14/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "event-listener",
+      "version": "5.4.2",
+      "checksum": "5a23add41df1562121a9393cb065eab5146a1242410f23a644851e90cfd669d2",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/event-listener",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/event-listener/event-listener-5.4.2.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/event-listener-5.4.2/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/event-listener-5.4.2/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "event-listener-strategy",
+      "version": "0.5.4",
+      "checksum": "8be9f3dfaaffdae2972880079a491a1a8bb7cbed0b8dd7a347f668b4150a3b93",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/event-listener-strategy",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/event-listener-strategy/event-listener-strategy-0.5.4.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/event-listener-strategy-0.5.4/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/event-listener-strategy-0.5.4/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "fastrand",
+      "version": "2.5.0",
+      "checksum": "da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/fastrand",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/fastrand/fastrand-2.5.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/fastrand-2.5.0/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/fastrand-2.5.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "fiat-crypto",
+      "version": "0.3.0",
+      "checksum": "64cd1e32ddd350061ae6edb1b082d7c54915b5c672c389143b9a63403a109f24",
+      "license": "MIT OR Apache-2.0 OR BSD-1-Clause",
+      "license_file": null,
+      "repository": "https://github.com/mit-plv/fiat-crypto",
+      "source_evidence": "downloaded-registry-source-checksum-verified",
+      "download_url": "https://static.crates.io/crates/fiat-crypto/fiat-crypto-0.3.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/fiat-crypto-0.3.0/LICENSE-MIT",
+          "sha256": "0034712d5e97a4f5b900a160a5c19d582b740d8e0638b4e44fd07e7b492dcd13"
+        },
+        {
+          "file": "third-party-license-texts/fiat-crypto-0.3.0/LICENSE-APACHE",
+          "sha256": "9eacbcb81be660840c714a560a9d65ba07913db98dd4baf969f78dd499fdd60f"
+        },
+        {
+          "file": "third-party-license-texts/fiat-crypto-0.3.0/COPYRIGHT",
+          "sha256": "6c935d087a2992d0f092665400a2fa99c98db58d96fbe29368f8f48182bed9aa"
+        },
+        {
+          "file": "third-party-license-texts/fiat-crypto-0.3.0/LICENSE-BSD-1",
+          "sha256": "0c1240e29b4a2c528bcc3ccc38a98b1dba5e3e6b465da910208935f082e2ced6"
+        }
+      ]
+    },
+    {
+      "name": "form_urlencoded",
+      "version": "1.2.3",
+      "checksum": "afa489199eaffb1211795df1c6236ce1ad0d41a6fa45250add73e3b02420f06e",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/servo/rust-url",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/form_urlencoded/form_urlencoded-1.2.3.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/form_urlencoded-1.2.3/LICENSE-MIT",
+          "sha256": "20c7855c364d57ea4c97889a5e8d98470a9952dade37bd9248b9a54431670e5e"
+        },
+        {
+          "file": "third-party-license-texts/form_urlencoded-1.2.3/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "futures-channel",
+      "version": "0.3.33",
+      "checksum": "262590f4fe6afeb0bc83be1daa64e52657fe185690a958af7f3ad0e92085c5ae",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/futures-channel/futures-channel-0.3.33.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/futures-channel-0.3.33/LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        },
+        {
+          "file": "third-party-license-texts/futures-channel-0.3.33/LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        }
+      ]
+    },
+    {
+      "name": "futures-core",
+      "version": "0.3.33",
+      "checksum": "2cd50c473c80f6d7c3670a752354b8e569b1a7cbfdc0419ec88e5edad85e0dc7",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/futures-core/futures-core-0.3.33.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/futures-core-0.3.33/LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        },
+        {
+          "file": "third-party-license-texts/futures-core-0.3.33/LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        }
+      ]
+    },
+    {
+      "name": "futures-io",
+      "version": "0.3.33",
+      "checksum": "4577ecaa3c4f96589d473f679a71b596316f6641bc350038b962a5daf0085d7a",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/futures-io/futures-io-0.3.33.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/futures-io-0.3.33/LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        },
+        {
+          "file": "third-party-license-texts/futures-io-0.3.33/LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        }
+      ]
+    },
+    {
+      "name": "futures-lite",
+      "version": "2.6.1",
+      "checksum": "f78e10609fe0e0b3f4157ffab1876319b5b0db102a2c60dc4626306dc46b44ad",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/futures-lite",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/futures-lite/futures-lite-2.6.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/futures-lite-2.6.1/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/futures-lite-2.6.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "file": "third-party-license-texts/futures-lite-2.6.1/LICENSE-THIRD-PARTY",
+          "sha256": "6226d0632e2e1a80c23597e964da9812ae193c535fe058154afb034e94167aa5"
+        }
+      ]
+    },
+    {
+      "name": "futures-sink",
+      "version": "0.3.33",
+      "checksum": "e34418ac499d6305c2fb5ad0ed2f6ac998c5f8ca209b4510f7f94242c647e307",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/futures-sink/futures-sink-0.3.33.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/futures-sink-0.3.33/LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        },
+        {
+          "file": "third-party-license-texts/futures-sink-0.3.33/LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        }
+      ]
+    },
+    {
+      "name": "futures-task",
+      "version": "0.3.33",
+      "checksum": "b231ed28831efb4a61a08580c4bc233ec56bc009f4cd8f52da2c3cb97df0c109",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/futures-task/futures-task-0.3.33.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/futures-task-0.3.33/LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        },
+        {
+          "file": "third-party-license-texts/futures-task-0.3.33/LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        }
+      ]
+    },
+    {
+      "name": "futures-util",
+      "version": "0.3.33",
+      "checksum": "a77a90a256fce34da66415271e30f94ee91c57b04b8a2c042d9cf3220179deaa",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/futures-util/futures-util-0.3.33.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/futures-util-0.3.33/LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        },
+        {
+          "file": "third-party-license-texts/futures-util-0.3.33/LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        }
+      ]
+    },
+    {
+      "name": "generic-array",
+      "version": "0.14.7",
+      "checksum": "85649ca51fd72272d7821adaf274ad91c288277713d9c18820d8499a7ff69e9a",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/fizyk20/generic-array.git",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/generic-array/generic-array-0.14.7.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/generic-array-0.14.7/LICENSE",
+          "sha256": "c09aae9d3c77b531f56351a9947bc7446511d6b025b3255312d3e3442a9a7583"
+        }
+      ]
+    },
+    {
+      "name": "getrandom",
+      "version": "0.4.3",
+      "checksum": "300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/rust-random/getrandom",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/getrandom/getrandom-0.4.3.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/getrandom-0.4.3/LICENSE-MIT",
+          "sha256": "523a42c25d245dde9c015f882cec7f4555aad883382a6cf19b4b7d9b2cd5419b"
+        },
+        {
+          "file": "third-party-license-texts/getrandom-0.4.3/LICENSE-APACHE",
+          "sha256": "aaff376532ea30a0cd5330b9502ad4a4c8bf769c539c87ffe78819d188a18ebf"
+        }
+      ]
+    },
+    {
+      "name": "hashbrown",
+      "version": "0.17.1",
+      "checksum": "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/rust-lang/hashbrown",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/hashbrown/hashbrown-0.17.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/hashbrown-0.17.1/LICENSE-MIT",
+          "sha256": "ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2"
+        },
+        {
+          "file": "third-party-license-texts/hashbrown-0.17.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "hermit-abi",
+      "version": "0.5.3",
+      "checksum": "e17592d60ebacc7d5e169f4663c5f84f9161cc90328abcfe8456f41e4dfcb284",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/hermit-os/hermit-rs",
+      "source_evidence": "downloaded-registry-source-checksum-verified",
+      "download_url": "https://static.crates.io/crates/hermit-abi/hermit-abi-0.5.3.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/hermit-abi-0.5.3/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/hermit-abi-0.5.3/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "hex",
+      "version": "0.4.3",
+      "checksum": "7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/KokaKiwi/rust-hex",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/hex/hex-0.4.3.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/hex-0.4.3/LICENSE-MIT",
+          "sha256": "f7bdb3426d045cd50efd4953026e3eb5a83d0199f458a075602611b9344da5b9"
+        },
+        {
+          "file": "third-party-license-texts/hex-0.4.3/LICENSE-APACHE",
+          "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+        }
+      ]
+    },
+    {
+      "name": "http",
+      "version": "1.5.0",
+      "checksum": "918d3568bebf352712bc2ef3d46a8bcf1a75b373be6539de198e9105cbbf9ce0",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/hyperium/http",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/http/http-1.5.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/http-1.5.0/LICENSE-MIT",
+          "sha256": "dc91f8200e4b2a1f9261035d4c18c33c246911a6c0f7b543d75347e61b249cff"
+        },
+        {
+          "file": "third-party-license-texts/http-1.5.0/LICENSE-APACHE",
+          "sha256": "8bb1b50b0e5c9399ae33bd35fab2769010fa6c14e8860c729a52295d84896b7a"
+        }
+      ]
+    },
+    {
+      "name": "http-body",
+      "version": "1.1.0",
+      "checksum": "ca2a8f2913ee65f60facd6a5905613afaa448497a0230cc41ce022d93290bc2c",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/hyperium/http-body",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/http-body/http-body-1.1.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/http-body-1.1.0/LICENSE",
+          "sha256": "248378d0a3383c173fb925f17141b88e71580b3ba17ddc6ac3d2a344683232ab"
+        }
+      ]
+    },
+    {
+      "name": "http-body-util",
+      "version": "0.1.4",
+      "checksum": "e9f41fd6a08e4d4ec69df65976da761afd5ad5e58a9d4acb46bd1c953a9e3ff2",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/hyperium/http-body",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/http-body-util/http-body-util-0.1.4.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/http-body-util-0.1.4/LICENSE",
+          "sha256": "248378d0a3383c173fb925f17141b88e71580b3ba17ddc6ac3d2a344683232ab"
+        }
+      ]
+    },
+    {
+      "name": "httparse",
+      "version": "1.10.1",
+      "checksum": "6dbf3de79e51f3d586ab4cb9d5c3e2c14aa28ed23d180cf89b4df0454a69cc87",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/seanmonstar/httparse",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/httparse/httparse-1.10.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/httparse-1.10.1/LICENSE-MIT",
+          "sha256": "391a5396cec6230bfabd4ef4eb2350eb895bc5efce377a2218f5702ed020d3e3"
+        },
+        {
+          "file": "third-party-license-texts/httparse-1.10.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "hybrid-array",
+      "version": "0.4.15",
+      "checksum": "27f864f10dfb56725ce5ce5472bc52252c8f93a4ab86327122cebf62c5f59a17",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/RustCrypto/hybrid-array",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/hybrid-array/hybrid-array-0.4.15.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/hybrid-array-0.4.15/LICENSE-MIT",
+          "sha256": "70c9d40f1f9545c3f133b8a67206e89da850f6468eed072281bb3701514114a9"
+        },
+        {
+          "file": "third-party-license-texts/hybrid-array-0.4.15/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        }
+      ]
+    },
+    {
+      "name": "hyper",
+      "version": "1.11.0",
+      "checksum": "d22053281f852e11534f5198498373cbb59295120a20771d90f7ed1897490a72",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/hyperium/hyper",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/hyper/hyper-1.11.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/hyper-1.11.0/LICENSE",
+          "sha256": "2d01890414494742ba4a509fcec8efa40f6d8be22cbd72be7cff08d6fda4ec89"
+        }
+      ]
+    },
+    {
+      "name": "hyper-util",
+      "version": "0.1.20",
+      "checksum": "96547c2556ec9d12fb1578c4eaf448b04993e7fb79cbaad930a656880a6bdfa0",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/hyperium/hyper-util",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/hyper-util/hyper-util-0.1.20.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/hyper-util-0.1.20/LICENSE",
+          "sha256": "9e0a97848ea543aef745c98e84fde696a9a3e0735538f6daefdd3cb1942effc1"
+        }
+      ]
+    },
+    {
+      "name": "icu_collections",
+      "version": "2.2.0",
+      "checksum": "2984d1cd16c883d7935b9e07e44071dca8d917fd52ecc02c04d5fa0b5a3f191c",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/icu_collections/icu_collections-2.2.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/icu_collections-2.2.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "icu_locale_core",
+      "version": "2.2.0",
+      "checksum": "92219b62b3e2b4d88ac5119f8904c10f8f61bf7e95b640d25ba3075e6cac2c29",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/icu_locale_core/icu_locale_core-2.2.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/icu_locale_core-2.2.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "icu_normalizer",
+      "version": "2.2.0",
+      "checksum": "c56e5ee99d6e3d33bd91c5d85458b6005a22140021cc324cea84dd0e72cff3b4",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/icu_normalizer/icu_normalizer-2.2.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/icu_normalizer-2.2.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "icu_normalizer_data",
+      "version": "2.2.0",
+      "checksum": "da3be0ae77ea334f4da67c12f149704f19f81d1adf7c51cf482943e84a2bad38",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/icu_normalizer_data/icu_normalizer_data-2.2.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/icu_normalizer_data-2.2.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "icu_properties",
+      "version": "2.2.0",
+      "checksum": "bee3b67d0ea5c2cca5003417989af8996f8604e34fb9ddf96208a033901e70de",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/icu_properties/icu_properties-2.2.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/icu_properties-2.2.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "icu_properties_data",
+      "version": "2.2.0",
+      "checksum": "8e2bbb201e0c04f7b4b3e14382af113e17ba4f63e2c9d2ee626b720cbce54a14",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/icu_properties_data/icu_properties_data-2.2.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/icu_properties_data-2.2.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "icu_provider",
+      "version": "2.2.0",
+      "checksum": "139c4cf31c8b5f33d7e199446eff9c1e02decfc2f0eec2c8d71f65befa45b421",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/icu_provider/icu_provider-2.2.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/icu_provider-2.2.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "1.1.0",
+      "checksum": "3b0875f23caa03898994f6ddc501886a45c7d3d62d04d2d90788d47be1b1e4de",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/servo/rust-url/",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/idna/idna-1.1.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/idna-1.1.0/LICENSE-MIT",
+          "sha256": "b38f11f6096706e6de553dabe2a7ed142d59b6fa8c97e290c67496154745cdd5"
+        },
+        {
+          "file": "third-party-license-texts/idna-1.1.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "idna_adapter",
+      "version": "1.2.2",
+      "checksum": "cb68373c0d6620ef8105e855e7745e18b0d00d3bdb07fb532e434244cdb9a714",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/hsivonen/idna_adapter",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/idna_adapter/idna_adapter-1.2.2.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/idna_adapter-1.2.2/LICENSE-MIT",
+          "sha256": "8b43ce8accd61e9d370b5ca9e9c4f953279b5c239926c62315b40e24df51b726"
+        },
+        {
+          "file": "third-party-license-texts/idna_adapter-1.2.2/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "indexmap",
+      "version": "2.14.2",
+      "checksum": "cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/indexmap-rs/indexmap",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/indexmap/indexmap-2.14.2.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/indexmap-2.14.2/LICENSE-MIT",
+          "sha256": "ecc269ef87fd38a1d98e30bfac9ba964a9dbd9315c3770fed98d4d7cb5882055"
+        },
+        {
+          "file": "third-party-license-texts/indexmap-2.14.2/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "ipnet",
+      "version": "2.12.1",
+      "checksum": "6a756c3fac73139e83f14c2d742155dd2b78d3ee56597b419a0579b7bdd6dd78",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/krisprice/ipnet",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/ipnet/ipnet-2.12.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/ipnet-2.12.1/LICENSE-MIT",
+          "sha256": "47dc9ff29128ddfb4d6a0435383c9f89120bc374dbcc1dd00b933a0b28aa7865"
+        },
+        {
+          "file": "third-party-license-texts/ipnet-2.12.1/LICENSE-APACHE",
+          "sha256": "87d9feb9238c6bd8e0024fc4733b06cff036f89f36d93b7df1c8a0549bbb7a5b"
+        }
+      ]
+    },
+    {
+      "name": "itoa",
+      "version": "1.0.18",
+      "checksum": "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/dtolnay/itoa",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/itoa/itoa-1.0.18.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/itoa-1.0.18/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/itoa-1.0.18/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "name": "js-sys",
+      "version": "0.3.103",
+      "checksum": "53b44bfcdb3f8d5837a46dae1ca9660a837176eee74a28b229bc626816589102",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys",
+      "source_evidence": "downloaded-registry-source-checksum-verified",
+      "download_url": "https://static.crates.io/crates/js-sys/js-sys-0.3.103.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/js-sys-0.3.103/LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        },
+        {
+          "file": "third-party-license-texts/js-sys-0.3.103/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "landlock",
+      "version": "0.4.7",
+      "checksum": "4cca98e95f35b29d469dade6724c6f96cec9236640f745a0e99b0334ec320ab1",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/landlock-lsm/rust-landlock",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/landlock/landlock-0.4.7.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/landlock-0.4.7/LICENSE-MIT",
+          "sha256": "d11fe3f1df9c3fd6fd020091899fcfccd0a949e0a32b461b4c68915f770e31a9"
+        },
+        {
+          "file": "third-party-license-texts/landlock-0.4.7/LICENSE-APACHE",
+          "sha256": "aa3233f1576aa9afb0a8418bb84b845fe07b6a76025b69af85f21df83323210c"
+        },
+        {
+          "file": "third-party-license-texts/landlock-0.4.7/COPYRIGHT",
+          "sha256": "779951f48fee980e71c6bb48815f343929ec5e99cfda7e741856eb4e25c2624c"
+        }
+      ]
+    },
+    {
+      "name": "libc",
+      "version": "0.2.189",
+      "checksum": "3eaf3ede3fee6db1a4c2ee091bf8a8b4dccdc6d17f656fb07896ee72867612f2",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/rust-lang/libc",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/libc/libc-0.2.189.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/libc-0.2.189/LICENSE-MIT",
+          "sha256": "123a331b5dbf04c30097fa43b8f858bc85df671fe776de498d01f3d6b7c1f69e"
+        },
+        {
+          "file": "third-party-license-texts/libc-0.2.189/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "name": "linux-raw-sys",
+      "version": "0.12.1",
+      "checksum": "32a66949e030da00e8c7d4434b251670a91556f4144941d37452769c25d58a53",
+      "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/sunfishcode/linux-raw-sys",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/linux-raw-sys/linux-raw-sys-0.12.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/linux-raw-sys-0.12.1/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/linux-raw-sys-0.12.1/LICENSE-Apache-2.0_WITH_LLVM-exception",
+          "sha256": "268872b9816f90fd8e85db5a28d33f8150ebb8dd016653fb39ef1f94f2686bc5"
+        },
+        {
+          "file": "third-party-license-texts/linux-raw-sys-0.12.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "file": "third-party-license-texts/linux-raw-sys-0.12.1/COPYRIGHT",
+          "sha256": "3290ae0fbc9ddb77d2239121d710f0bb9d31b3b4744e6d97fe01e652b4c1870b"
+        }
+      ]
+    },
+    {
+      "name": "litemap",
+      "version": "0.8.2",
+      "checksum": "92daf443525c4cce67b150400bc2316076100ce0b3686209eb8cf3c31612e6f0",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/litemap/litemap-0.8.2.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/litemap-0.8.2/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "log",
+      "version": "0.4.33",
+      "checksum": "0ceec5bc11778974d1bcb055b18002eba7f4b3518b6a0081b3af5f21666da9ad",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/rust-lang/log",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/log/log-0.4.33.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/log-0.4.33/LICENSE-MIT",
+          "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+        },
+        {
+          "file": "third-party-license-texts/log-0.4.33/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "memchr",
+      "version": "2.8.3",
+      "checksum": "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98",
+      "license": "Unlicense OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/BurntSushi/memchr",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/memchr/memchr-2.8.3.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/memchr-2.8.3/LICENSE-MIT",
+          "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+        },
+        {
+          "file": "third-party-license-texts/memchr-2.8.3/UNLICENSE",
+          "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c"
+        },
+        {
+          "file": "third-party-license-texts/memchr-2.8.3/COPYING",
+          "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f"
+        }
+      ]
+    },
+    {
+      "name": "memoffset",
+      "version": "0.9.1",
+      "checksum": "488016bfae457b036d996092f6cb448677611ce4449e970ceaf42695203f218a",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/Gilnaa/memoffset",
+      "source_evidence": "downloaded-registry-source-checksum-verified",
+      "download_url": "https://static.crates.io/crates/memoffset/memoffset-0.9.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/memoffset-0.9.1/LICENSE",
+          "sha256": "3234ac55816264ee7b6c7ee27efd61cf0a1fe775806870e3d9b4c41ea73c5cb1"
+        }
+      ]
+    },
+    {
+      "name": "mio",
+      "version": "1.2.2",
+      "checksum": "30d65c71f1ce40ab09135ce117d742b9f8a19ff91a41a8b57ed50bc2de59c427",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/tokio-rs/mio",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/mio/mio-1.2.2.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/mio-1.2.2/LICENSE",
+          "sha256": "07919255c7e04793d8ea760d6c2ce32d19f9ff02bdbdde3ce90b1e1880929a9b"
+        }
+      ]
+    },
+    {
+      "name": "once_cell",
+      "version": "1.21.4",
+      "checksum": "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/matklad/once_cell",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/once_cell/once_cell-1.21.4.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/once_cell-1.21.4/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/once_cell-1.21.4/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "ordered-stream",
+      "version": "0.2.0",
+      "checksum": "9aa2b01e1d916879f73a53d01d1d6cee68adbb31d6d9177a8cfce093cced1d50",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/danieldg/ordered-stream",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/ordered-stream/ordered-stream-0.2.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/ordered-stream-0.2.0/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/ordered-stream-0.2.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "parking",
+      "version": "2.2.1",
+      "checksum": "f38d5652c16fde515bb1ecef450ab0f6a219d619a7274976324d5e377f7dceba",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/parking",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/parking/parking-2.2.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/parking-2.2.1/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/parking-2.2.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "file": "third-party-license-texts/parking-2.2.1/LICENSE-THIRD-PARTY",
+          "sha256": "9a6d7a3c1b8edcc706c4b6c37f8dae9a77f02c7f9051df603f975db136b55419"
+        }
+      ]
+    },
+    {
+      "name": "percent-encoding",
+      "version": "2.3.2",
+      "checksum": "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/servo/rust-url/",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/percent-encoding/percent-encoding-2.3.2.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/percent-encoding-2.3.2/LICENSE-MIT",
+          "sha256": "b38f11f6096706e6de553dabe2a7ed142d59b6fa8c97e290c67496154745cdd5"
+        },
+        {
+          "file": "third-party-license-texts/percent-encoding-2.3.2/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "pin-project-lite",
+      "version": "0.2.17",
+      "checksum": "a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/taiki-e/pin-project-lite",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/pin-project-lite/pin-project-lite-0.2.17.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/pin-project-lite-0.2.17/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/pin-project-lite-0.2.17/LICENSE-APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        }
+      ]
+    },
+    {
+      "name": "piper",
+      "version": "0.2.5",
+      "checksum": "c835479a4443ded371d6c535cbfd8d31ad92c5d23ae9770a61bc155e4992a3c1",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/piper",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/piper/piper-0.2.5.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/piper-0.2.5/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/piper-0.2.5/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "polling",
+      "version": "3.11.0",
+      "checksum": "5d0e4f59085d47d8241c88ead0f274e8a0cb551f3625263c05eb8dd897c34218",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/smol-rs/polling",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/polling/polling-3.11.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/polling-3.11.0/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/polling-3.11.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "potential_utf",
+      "version": "0.1.5",
+      "checksum": "0103b1cef7ec0cf76490e969665504990193874ea05c85ff9bab8b911d0a0564",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/potential_utf/potential_utf-0.1.5.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/potential_utf-0.1.5/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "proc-macro-crate",
+      "version": "3.5.0",
+      "checksum": "e67ba7e9b2b56446f1d419b1d807906278ffa1a658a8a5d8a39dcb1f5a78614f",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/bkchr/proc-macro-crate",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/proc-macro-crate/proc-macro-crate-3.5.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/proc-macro-crate-3.5.0/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/proc-macro-crate-3.5.0/LICENSE-APACHE",
+          "sha256": "8ada45cd9f843acf64e4722ae262c622a2b3b3007c7310ef36ac1061a30f6adb"
+        }
+      ]
+    },
+    {
+      "name": "proc-macro2",
+      "version": "1.0.107",
+      "checksum": "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/dtolnay/proc-macro2",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/proc-macro2/proc-macro2-1.0.107.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/proc-macro2-1.0.107/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/proc-macro2-1.0.107/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "name": "quote",
+      "version": "1.0.47",
+      "checksum": "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/dtolnay/quote",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/quote/quote-1.0.47.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/quote-1.0.47/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/quote-1.0.47/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "name": "r-efi",
+      "version": "6.0.0",
+      "checksum": "f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf",
+      "license": "MIT OR Apache-2.0 OR LGPL-2.1-or-later",
+      "license_file": null,
+      "repository": "https://github.com/r-efi/r-efi",
+      "source_evidence": "downloaded-registry-source-checksum-verified",
+      "download_url": "https://static.crates.io/crates/r-efi/r-efi-6.0.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/r-efi-6.0.0/AUTHORS",
+          "sha256": "d027e91dbc9cdbb2f1190068e498bd6b61cff022b6a032b191021ba658d96111",
+          "supplemental_review": "03J-C locked-archive byte verification; not legal clearance"
+        },
+        {
+          "file": "third-party-license-texts/r-efi-6.0.0/README.md",
+          "sha256": "420f65fec3ba2e89d49da51b222d2881d26959037a7b7d3794143db4bd4627b1",
+          "supplemental_review": "03J-C locked-archive byte verification; not legal clearance"
+        }
+      ]
+    },
+    {
+      "name": "reqwest",
+      "version": "0.13.4",
+      "checksum": "219c5811de6525e5416c7d5d53bb656d3afdbc6c5af816e0802bcfa42dbdc1c3",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/seanmonstar/reqwest",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/reqwest/reqwest-0.13.4.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/reqwest-0.13.4/LICENSE-MIT",
+          "sha256": "dd87e27dfbaa888cb77ea34592648a7743636b8dce07e49543bddda0fcfc73bc"
+        },
+        {
+          "file": "third-party-license-texts/reqwest-0.13.4/LICENSE-APACHE",
+          "sha256": "751963a8b88c0e3a9f27e98933079fbcf09b9998b2c13ac49c2e4d58444520d6"
+        }
+      ]
+    },
+    {
+      "name": "rustc_version",
+      "version": "0.4.1",
+      "checksum": "cfcb3a22ef46e85b45de6ee7e79d063319ebb6594faafcf1c225ea92ab6e9b92",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/djc/rustc-version-rs",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/rustc_version/rustc_version-0.4.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/rustc_version-0.4.1/LICENSE-MIT",
+          "sha256": "c9a75f18b9ab2927829a208fc6aa2cf4e63b8420887ba29cdb265d6619ae82d5"
+        },
+        {
+          "file": "third-party-license-texts/rustc_version-0.4.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "rustix",
+      "version": "1.1.6",
+      "checksum": "e5e76742e5294153d4dde1207dbec5bdd81eef6fabdc0d2118babadabfd858aa",
+      "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/bytecodealliance/rustix",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/rustix/rustix-1.1.6.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/rustix-1.1.6/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/rustix-1.1.6/LICENSE-Apache-2.0_WITH_LLVM-exception",
+          "sha256": "268872b9816f90fd8e85db5a28d33f8150ebb8dd016653fb39ef1f94f2686bc5"
+        },
+        {
+          "file": "third-party-license-texts/rustix-1.1.6/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "file": "third-party-license-texts/rustix-1.1.6/COPYRIGHT",
+          "sha256": "377c2e7c53250cc5905c0b0532d35973392af16ffb9596a41d99d202cf3617c9"
+        }
+      ]
+    },
+    {
+      "name": "rustversion",
+      "version": "1.0.23",
+      "checksum": "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/dtolnay/rustversion",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/rustversion/rustversion-1.0.23.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/rustversion-1.0.23/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/rustversion-1.0.23/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "name": "semver",
+      "version": "1.0.28",
+      "checksum": "8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/dtolnay/semver",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/semver/semver-1.0.28.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/semver-1.0.28/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/semver-1.0.28/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "name": "serde",
+      "version": "1.0.229",
+      "checksum": "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/serde-rs/serde",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/serde/serde-1.0.229.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/serde-1.0.229/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/serde-1.0.229/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "name": "serde_core",
+      "version": "1.0.229",
+      "checksum": "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/serde-rs/serde",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/serde_core/serde_core-1.0.229.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/serde_core-1.0.229/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/serde_core-1.0.229/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "name": "serde_derive",
+      "version": "1.0.229",
+      "checksum": "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/serde-rs/serde",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/serde_derive/serde_derive-1.0.229.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/serde_derive-1.0.229/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/serde_derive-1.0.229/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "name": "serde_json",
+      "version": "1.0.151",
+      "checksum": "c841b55ecdae098c80dcae9cf767f6f8a0c2cdb3416bbef72181df4d0fe73f14",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/serde-rs/json",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/serde_json/serde_json-1.0.151.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/serde_json-1.0.151/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/serde_json-1.0.151/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "name": "serde_repr",
+      "version": "0.1.21",
+      "checksum": "8d3b1629de253c70a0508c3899572da79ca359fdab27c7920ff00406df418906",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/dtolnay/serde-repr",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/serde_repr/serde_repr-0.1.21.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/serde_repr-0.1.21/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/serde_repr-0.1.21/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "name": "sha2",
+      "version": "0.10.9",
+      "checksum": "a7507d819769d01a365ab707794a4084392c824f54a7a6a7862f8c3d0892b283",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/RustCrypto/hashes",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/sha2/sha2-0.10.9.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/sha2-0.10.9/LICENSE-MIT",
+          "sha256": "b4eb00df6e2a4d22518fcaa6a2b4646f249b3a3c9814509b22bd2091f1392ff1"
+        },
+        {
+          "file": "third-party-license-texts/sha2-0.10.9/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        }
+      ]
+    },
+    {
+      "name": "sha2",
+      "version": "0.11.0",
+      "checksum": "446ba717509524cb3f22f17ecc096f10f4822d76ab5c0b9822c5f9c284e825f4",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/RustCrypto/hashes",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/sha2/sha2-0.11.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/sha2-0.11.0/LICENSE-MIT",
+          "sha256": "831e0f43ad0bf014c1c4fec5767aae470434c1d66d6e671be2d823e729063e25"
+        },
+        {
+          "file": "third-party-license-texts/sha2-0.11.0/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        }
+      ]
+    },
+    {
+      "name": "signal-hook-registry",
+      "version": "1.4.8",
+      "checksum": "c4db69cba1110affc0e9f7bcd48bbf87b3f4fc7c61fc9155afd4c469eb3d6c1b",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/vorner/signal-hook",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/signal-hook-registry/signal-hook-registry-1.4.8.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/signal-hook-registry-1.4.8/LICENSE-MIT",
+          "sha256": "503558bfefe66ca15e4e3f7955b3cb0ec87fd52f29bf24b336af7bd00e946d5c"
+        },
+        {
+          "file": "third-party-license-texts/signal-hook-registry-1.4.8/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "signature",
+      "version": "3.0.0",
+      "checksum": "28d567dcbaf0049cb8ac2608a76cd95ff9e4412e1899d389ee400918ca7537f5",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/RustCrypto/traits",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/signature/signature-3.0.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/signature-3.0.0/LICENSE-MIT",
+          "sha256": "9aa4f92bfcde293ebeca9e2379fa18d1d61f000977da144c7b74c2986c9b6466"
+        },
+        {
+          "file": "third-party-license-texts/signature-3.0.0/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        }
+      ]
+    },
+    {
+      "name": "slab",
+      "version": "0.4.12",
+      "checksum": "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/tokio-rs/slab",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/slab/slab-0.4.12.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/slab-0.4.12/LICENSE",
+          "sha256": "8ce0830173fdac609dfb4ea603fdc002c2f4af0dc9b1a005653f5da9cf534b18"
+        }
+      ]
+    },
+    {
+      "name": "smallvec",
+      "version": "1.15.2",
+      "checksum": "8ed6a63f02c8539c91a8685a86f4099661ba3da017932f6ebbea6de3f0fa7c90",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/servo/rust-smallvec",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/smallvec/smallvec-1.15.2.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/smallvec-1.15.2/LICENSE-MIT",
+          "sha256": "0b28172679e0009b655da42797c03fd163a3379d5cfa67ba1f1655e974a2a1a9"
+        },
+        {
+          "file": "third-party-license-texts/smallvec-1.15.2/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "socket2",
+      "version": "0.6.5",
+      "checksum": "c3d1e2c7f27f8d4cb10542a02c49005dbd6e93095799d6f3be745fae9f8fedd4",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/rust-lang/socket2",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/socket2/socket2-0.6.5.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/socket2-0.6.5/LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        },
+        {
+          "file": "third-party-license-texts/socket2-0.6.5/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "stable_deref_trait",
+      "version": "1.2.1",
+      "checksum": "6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/storyyeller/stable_deref_trait",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/stable_deref_trait/stable_deref_trait-1.2.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/stable_deref_trait-1.2.1/LICENSE-MIT",
+          "sha256": "5e05b024f653a5ce199e77cbbbd42fb5553562ec714b819421ed0c3e552a75d7"
+        },
+        {
+          "file": "third-party-license-texts/stable_deref_trait-1.2.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "subtle",
+      "version": "2.6.1",
+      "checksum": "13c2bddecc57b384dee18652358fb23172facb8a2c51ccc10d74c157bdea3292",
+      "license": "BSD-3-Clause",
+      "license_file": null,
+      "repository": "https://github.com/dalek-cryptography/subtle",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/subtle/subtle-2.6.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/subtle-2.6.1/LICENSE",
+          "sha256": "d1fc1bc0d155df60b2e7705b6b2ae02a05c96f948e1cec6e2fb86360b09f346b"
+        }
+      ]
+    },
+    {
+      "name": "syn",
+      "version": "2.0.119",
+      "checksum": "872831b642d1a07999a962a351ed35b955ea2cfc8f3862091e2a240a84f17297",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/dtolnay/syn",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/syn/syn-2.0.119.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/syn-2.0.119/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/syn-2.0.119/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "name": "syn",
+      "version": "3.0.3",
+      "checksum": "53e9bae58849f64dfa4f5d5ae372c8341f7305f82a3868709269343628b659a3",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/dtolnay/syn",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/syn/syn-3.0.3.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/syn-3.0.3/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/syn-3.0.3/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "name": "sync_wrapper",
+      "version": "1.0.2",
+      "checksum": "0bf256ce5efdfa370213c1dabab5935a12e49f2c58d15e9eac2870d3b4f27263",
+      "license": "Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/Actyx/sync_wrapper",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/sync_wrapper/sync_wrapper-1.0.2.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/sync_wrapper-1.0.2/LICENSE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        }
+      ]
+    },
+    {
+      "name": "synstructure",
+      "version": "0.13.2",
+      "checksum": "728a70f3dbaf5bab7f0c4b1ac8d7ae5ea60a4b5549c8a5914361c99147a709d2",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/mystor/synstructure",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/synstructure/synstructure-0.13.2.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/synstructure-0.13.2/LICENSE",
+          "sha256": "219920e865eee70b7dcfc948a86b099e7f4fe2de01bcca2ca9a20c0a033f2b59"
+        }
+      ]
+    },
+    {
+      "name": "tempfile",
+      "version": "3.27.0",
+      "checksum": "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/Stebalien/tempfile",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/tempfile/tempfile-3.27.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/tempfile-3.27.0/LICENSE-MIT",
+          "sha256": "8b427f5bc501764575e52ba4f9d95673cf8f6d80a86d0d06599852e1a9a20a36"
+        },
+        {
+          "file": "third-party-license-texts/tempfile-3.27.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "thiserror",
+      "version": "2.0.20",
+      "checksum": "ec86235f5fcc2a73650310756d2ac5b138a5780bbbdfae3eeccec992c435ba4f",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/dtolnay/thiserror",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/thiserror/thiserror-2.0.20.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/thiserror-2.0.20/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/thiserror-2.0.20/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "name": "thiserror-impl",
+      "version": "2.0.20",
+      "checksum": "bc04cd3e1236dd4a98afca4569f2deb3f120e5422a4023be2cb683f8486292af",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/dtolnay/thiserror",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/thiserror-impl/thiserror-impl-2.0.20.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/thiserror-impl-2.0.20/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/thiserror-impl-2.0.20/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "name": "tinystr",
+      "version": "0.8.3",
+      "checksum": "c8323304221c2a851516f22236c5722a72eaa19749016521d6dff0824447d96d",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/tinystr/tinystr-0.8.3.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/tinystr-0.8.3/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "tokio",
+      "version": "1.54.1",
+      "checksum": "b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/tokio-rs/tokio",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/tokio/tokio-1.54.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/tokio-1.54.1/LICENSE",
+          "sha256": "253cd04c6714889df2d32f3f64d669179a1c95c76ac43c40882c52eb06bc3552"
+        }
+      ]
+    },
+    {
+      "name": "toml_datetime",
+      "version": "1.1.1+spec-1.1.0",
+      "checksum": "3165f65f62e28e0115a00b2ebdd37eb6f3b641855f9d636d3cd4103767159ad7",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/toml-rs/toml",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/toml_datetime/toml_datetime-1.1.1+spec-1.1.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/toml_datetime-1.1.1+spec-1.1.0/LICENSE-MIT",
+          "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+        },
+        {
+          "file": "third-party-license-texts/toml_datetime-1.1.1+spec-1.1.0/LICENSE-APACHE",
+          "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+        }
+      ]
+    },
+    {
+      "name": "toml_edit",
+      "version": "0.25.15+spec-1.1.0",
+      "checksum": "1340ea94a5856333492c9064b02c778b191dd2c853778d9609debdcdfea3a614",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/toml-rs/toml",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/toml_edit/toml_edit-0.25.15+spec-1.1.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/toml_edit-0.25.15+spec-1.1.0/LICENSE-MIT",
+          "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+        },
+        {
+          "file": "third-party-license-texts/toml_edit-0.25.15+spec-1.1.0/LICENSE-APACHE",
+          "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+        }
+      ]
+    },
+    {
+      "name": "toml_parser",
+      "version": "1.1.3+spec-1.1.0",
+      "checksum": "1d38ac1cf9b95face32296c0a3ede1fdc270627c9d9c02a7274dd6d960dc4d56",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/toml-rs/toml",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/toml_parser/toml_parser-1.1.3+spec-1.1.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/toml_parser-1.1.3+spec-1.1.0/LICENSE-MIT",
+          "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+        },
+        {
+          "file": "third-party-license-texts/toml_parser-1.1.3+spec-1.1.0/LICENSE-APACHE",
+          "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+        }
+      ]
+    },
+    {
+      "name": "tower",
+      "version": "0.5.3",
+      "checksum": "ebe5ef63511595f1344e2d5cfa636d973292adc0eec1f0ad45fae9f0851ab1d4",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/tower-rs/tower",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/tower/tower-0.5.3.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/tower-0.5.3/LICENSE",
+          "sha256": "4249c8e6c5ebb85f97c77e6457c6fafc1066406eb8f1ef61e796fbdc5ff18482"
+        }
+      ]
+    },
+    {
+      "name": "tower-http",
+      "version": "0.6.11",
+      "checksum": "4cfcf7e2740e6fc6d4d688b4ef00650406bb94adf4731e43c096c3a19fe40840",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/tower-rs/tower-http",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/tower-http/tower-http-0.6.11.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/tower-http-0.6.11/LICENSE",
+          "sha256": "5049cf464977eff4b4fcfa7988d84e74116956a3eb9d5f1d451b3f828f945233"
+        }
+      ]
+    },
+    {
+      "name": "tower-layer",
+      "version": "0.3.3",
+      "checksum": "121c2a6cda46980bb0fcd1647ffaf6cd3fc79a013de288782836f6df9c48780e",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/tower-rs/tower",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/tower-layer/tower-layer-0.3.3.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/tower-layer-0.3.3/LICENSE",
+          "sha256": "4249c8e6c5ebb85f97c77e6457c6fafc1066406eb8f1ef61e796fbdc5ff18482"
+        }
+      ]
+    },
+    {
+      "name": "tower-service",
+      "version": "0.3.3",
+      "checksum": "8df9b6e13f2d32c91b9bd719c00d1958837bc7dec474d94952798cc8e69eeec3",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/tower-rs/tower",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/tower-service/tower-service-0.3.3.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/tower-service-0.3.3/LICENSE",
+          "sha256": "4249c8e6c5ebb85f97c77e6457c6fafc1066406eb8f1ef61e796fbdc5ff18482"
+        }
+      ]
+    },
+    {
+      "name": "tracing",
+      "version": "0.1.44",
+      "checksum": "63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/tokio-rs/tracing",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/tracing/tracing-0.1.44.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/tracing-0.1.44/LICENSE",
+          "sha256": "898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1"
+        }
+      ]
+    },
+    {
+      "name": "tracing-attributes",
+      "version": "0.1.31",
+      "checksum": "7490cfa5ec963746568740651ac6781f701c9c5ea257c58e057f3ba8cf69e8da",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/tokio-rs/tracing",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/tracing-attributes/tracing-attributes-0.1.31.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/tracing-attributes-0.1.31/LICENSE",
+          "sha256": "898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1"
+        }
+      ]
+    },
+    {
+      "name": "tracing-core",
+      "version": "0.1.36",
+      "checksum": "db97caf9d906fbde555dd62fa95ddba9eecfd14cb388e4f491a66d74cd5fb79a",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/tokio-rs/tracing",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/tracing-core/tracing-core-0.1.36.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/tracing-core-0.1.36/LICENSE",
+          "sha256": "898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1"
+        },
+        {
+          "file": "third-party-license-texts/tracing-core-0.1.36/src/spin/LICENSE",
+          "sha256": "58545fed1565e42d687aecec6897d35c6d37ccb71479a137c0deb2203e125c79"
+        }
+      ]
+    },
+    {
+      "name": "try-lock",
+      "version": "0.2.5",
+      "checksum": "e421abadd41a4225275504ea4d6566923418b7f05506fbc9c0fe86ba7396114b",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/seanmonstar/try-lock",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/try-lock/try-lock-0.2.5.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/try-lock-0.2.5/LICENSE",
+          "sha256": "c816a0749cdc6bf062a5111c159723de51b2bfac66a1dac2655abd9e6b1583eb"
+        }
+      ]
+    },
+    {
+      "name": "typenum",
+      "version": "1.20.1",
+      "checksum": "b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/paholg/typenum",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/typenum/typenum-1.20.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/typenum-1.20.1/LICENSE",
+          "sha256": "db11fec9946737df39ca3898d9cd8c10ec6f6c3a884a6802b0ad0b81b4e8f23a"
+        },
+        {
+          "file": "third-party-license-texts/typenum-1.20.1/LICENSE-MIT",
+          "sha256": "a825bd853ab71619a4923d7b4311221427848070ff44d990da39b0b274c1683f"
+        },
+        {
+          "file": "third-party-license-texts/typenum-1.20.1/LICENSE-APACHE",
+          "sha256": "516b24e051bf5630880ebbd55c40a25ce9552ebaf8970a53e8976eb70e522406"
+        }
+      ]
+    },
+    {
+      "name": "uds_windows",
+      "version": "1.2.1",
+      "checksum": "f2f6fb2847f6742cd76af783a2a2c49e9375d0a111c7bef6f71cd9e738c72d6e",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/haraldh/rust_uds_windows",
+      "source_evidence": "downloaded-registry-source-checksum-verified",
+      "download_url": "https://static.crates.io/crates/uds_windows/uds_windows-1.2.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/uds_windows-1.2.1/LICENSE",
+          "sha256": "27ebda9d51f0a56b7e281ccd8230a27236dcb51c05f64b07869ecf6e965d68b0"
+        },
+        {
+          "file": "third-party-license-texts/uds_windows-1.2.1/THIRDPARTYNOTICES",
+          "sha256": "943312cc53d8eb84176f7b2a62568bf4fa0d9cf9d66713d7b0cafae0b2086f40",
+          "supplemental_review": "03J-C locked-archive byte verification; not legal clearance"
+        }
+      ]
+    },
+    {
+      "name": "unicode-ident",
+      "version": "1.0.24",
+      "checksum": "e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75",
+      "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/dtolnay/unicode-ident",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/unicode-ident/unicode-ident-1.0.24.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/unicode-ident-1.0.24/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/unicode-ident-1.0.24/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "file": "third-party-license-texts/unicode-ident-1.0.24/LICENSE-UNICODE",
+          "sha256": "f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1"
+        }
+      ]
+    },
+    {
+      "name": "url",
+      "version": "2.5.9",
+      "checksum": "f00cd2407bb42c0ef17be88d4cf020f5cceffd121665bac9b8b9493a369b3b1a",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/servo/rust-url",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/url/url-2.5.9.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/url-2.5.9/LICENSE-MIT",
+          "sha256": "b38f11f6096706e6de553dabe2a7ed142d59b6fa8c97e290c67496154745cdd5"
+        },
+        {
+          "file": "third-party-license-texts/url-2.5.9/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "utf8_iter",
+      "version": "1.0.4",
+      "checksum": "b6c140620e7ffbb22c2dee59cafe6084a59b5ffc27a8859a5f0d494b5d52b6be",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/hsivonen/utf8_iter",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/utf8_iter/utf8_iter-1.0.4.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/utf8_iter-1.0.4/LICENSE-MIT",
+          "sha256": "3fa4ca83dcc9237839b1bdeb2e6d16bdfb5ec0c5ce42b24694d8bbf0dcbef72c"
+        },
+        {
+          "file": "third-party-license-texts/utf8_iter-1.0.4/LICENSE-APACHE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "file": "third-party-license-texts/utf8_iter-1.0.4/COPYRIGHT",
+          "sha256": "c30152c94a6d75e021adbc52b3a52470366a46edb917e17deae3259251af244c"
+        }
+      ]
+    },
+    {
+      "name": "uuid",
+      "version": "1.26.1",
+      "checksum": "2ef6dac1e96601b4fb3acccccff2139741fcb757cb9a36089bf5be91cfb285ce",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/uuid-rs/uuid",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/uuid/uuid-1.26.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/uuid-1.26.1/LICENSE-MIT",
+          "sha256": "436bc5a105d8e57dcd8778730f3754f7bf39c14d2f530e4cde4bd2d17a83ec3d"
+        },
+        {
+          "file": "third-party-license-texts/uuid-1.26.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "version_check",
+      "version": "0.9.5",
+      "checksum": "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a",
+      "license": "MIT/Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/SergioBenitez/version_check",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/version_check/version_check-0.9.5.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/version_check-0.9.5/LICENSE-MIT",
+          "sha256": "b7e650f3fce5c53249d1cdc608b54df156a97edd636cf9d23498d0cfe7aec63e"
+        },
+        {
+          "file": "third-party-license-texts/version_check-0.9.5/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "want",
+      "version": "0.3.1",
+      "checksum": "bfa7760aed19e106de2c7c0b581b509f2f25d3dacaf737cb82ac61bc6d760b0e",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/seanmonstar/want",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/want/want-0.3.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/want-0.3.1/LICENSE",
+          "sha256": "a65f5d0a945d267751344c95665945b90c030ea107faf5c85d518929886187da"
+        }
+      ]
+    },
+    {
+      "name": "wasi",
+      "version": "0.11.1+wasi-snapshot-preview1",
+      "checksum": "ccf3ec651a847eb01de73ccad15eb7d99f80485de043efb2f370cd654f4ea44b",
+      "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/bytecodealliance/wasi",
+      "source_evidence": "downloaded-registry-source-checksum-verified",
+      "download_url": "https://static.crates.io/crates/wasi/wasi-0.11.1+wasi-snapshot-preview1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/wasi-0.11.1+wasi-snapshot-preview1/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "file": "third-party-license-texts/wasi-0.11.1+wasi-snapshot-preview1/LICENSE-Apache-2.0_WITH_LLVM-exception",
+          "sha256": "268872b9816f90fd8e85db5a28d33f8150ebb8dd016653fb39ef1f94f2686bc5"
+        },
+        {
+          "file": "third-party-license-texts/wasi-0.11.1+wasi-snapshot-preview1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "wasm-bindgen",
+      "version": "0.2.126",
+      "checksum": "4b067c0c11094aef6b7a801c1e34a26affafdf3d051dba08456b868789aaf9a4",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen",
+      "source_evidence": "downloaded-registry-source-checksum-verified",
+      "download_url": "https://static.crates.io/crates/wasm-bindgen/wasm-bindgen-0.2.126.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/wasm-bindgen-0.2.126/LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        },
+        {
+          "file": "third-party-license-texts/wasm-bindgen-0.2.126/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "wasm-bindgen-futures",
+      "version": "0.4.76",
+      "checksum": "c62df1340f32221cb9c54d6a27b030e3dba64361d4a95bed55f9aacb44da291d",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/futures",
+      "source_evidence": "downloaded-registry-source-checksum-verified",
+      "download_url": "https://static.crates.io/crates/wasm-bindgen-futures/wasm-bindgen-futures-0.4.76.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/wasm-bindgen-futures-0.4.76/LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        },
+        {
+          "file": "third-party-license-texts/wasm-bindgen-futures-0.4.76/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "wasm-bindgen-macro",
+      "version": "0.2.126",
+      "checksum": "167ce5e579f6bcf889c4f7175a8a5a585de84e8ff93976ce393efa5f2837aab1",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro",
+      "source_evidence": "downloaded-registry-source-checksum-verified",
+      "download_url": "https://static.crates.io/crates/wasm-bindgen-macro/wasm-bindgen-macro-0.2.126.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/wasm-bindgen-macro-0.2.126/LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        },
+        {
+          "file": "third-party-license-texts/wasm-bindgen-macro-0.2.126/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "wasm-bindgen-macro-support",
+      "version": "0.2.126",
+      "checksum": "f3997c7839262f4ef12cf90b818d6340c18e80f263f1a94bf157d0ec4420380e",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro-support",
+      "source_evidence": "downloaded-registry-source-checksum-verified",
+      "download_url": "https://static.crates.io/crates/wasm-bindgen-macro-support/wasm-bindgen-macro-support-0.2.126.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/wasm-bindgen-macro-support-0.2.126/LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        },
+        {
+          "file": "third-party-license-texts/wasm-bindgen-macro-support-0.2.126/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "wasm-bindgen-shared",
+      "version": "0.2.126",
+      "checksum": "dc1b4cb0cc549fcf58d7dfc081778139b3d283a081644e833e84682ad71cea24",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared",
+      "source_evidence": "downloaded-registry-source-checksum-verified",
+      "download_url": "https://static.crates.io/crates/wasm-bindgen-shared/wasm-bindgen-shared-0.2.126.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/wasm-bindgen-shared-0.2.126/LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        },
+        {
+          "file": "third-party-license-texts/wasm-bindgen-shared-0.2.126/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "web-sys",
+      "version": "0.3.103",
+      "checksum": "8622dcb61c0bcc9fffa6938bed81210af2da9a7e4a1a834b2e37a59b6dfb6141",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/web-sys",
+      "source_evidence": "downloaded-registry-source-checksum-verified",
+      "download_url": "https://static.crates.io/crates/web-sys/web-sys-0.3.103.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/web-sys-0.3.103/LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        },
+        {
+          "file": "third-party-license-texts/web-sys-0.3.103/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        }
+      ]
+    },
+    {
+      "name": "windows-link",
+      "version": "0.2.1",
+      "checksum": "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source_evidence": "downloaded-registry-source-checksum-verified",
+      "download_url": "https://static.crates.io/crates/windows-link/windows-link-0.2.1.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/windows-link-0.2.1/license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        },
+        {
+          "file": "third-party-license-texts/windows-link-0.2.1/license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        }
+      ]
+    },
+    {
+      "name": "windows-sys",
+      "version": "0.61.2",
+      "checksum": "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source_evidence": "downloaded-registry-source-checksum-verified",
+      "download_url": "https://static.crates.io/crates/windows-sys/windows-sys-0.61.2.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/windows-sys-0.61.2/license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        },
+        {
+          "file": "third-party-license-texts/windows-sys-0.61.2/license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        }
+      ]
+    },
+    {
+      "name": "winnow",
+      "version": "1.0.4",
+      "checksum": "23b97319f7b8343df12cc98938e5c3eb436064524c8d2b4e30a1d3a36eecdf81",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/winnow-rs/winnow",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/winnow/winnow-1.0.4.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/winnow-1.0.4/LICENSE-MIT",
+          "sha256": "cb5aedb296c5246d1f22e9099f925a65146f9f0d6b4eebba97fd27a6cdbbab2d"
+        }
+      ]
+    },
+    {
+      "name": "writeable",
+      "version": "0.6.3",
+      "checksum": "1ffae5123b2d3fc086436f8834ae3ab053a283cfac8fe0a0b8eaae044768a4c4",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/writeable/writeable-0.6.3.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/writeable-0.6.3/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "yoke",
+      "version": "0.8.3",
+      "checksum": "709fe23a0424b6a435d82152b1bd3fdfb0833487d5fa90d05d42762a9891fef5",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/yoke/yoke-0.8.3.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/yoke-0.8.3/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "yoke-derive",
+      "version": "0.8.2",
+      "checksum": "de844c262c8848816172cef550288e7dc6c7b7814b4ee56b3e1553f275f1858e",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/yoke-derive/yoke-derive-0.8.2.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/yoke-derive-0.8.2/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "zbus",
+      "version": "5.19.0",
+      "checksum": "5db4be7c075cb421e4b7ee645541604239bd243ba7c357511f4ff3a74b555907",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/z-galaxy/zbus/",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/zbus/zbus-5.19.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/zbus-5.19.0/LICENSE",
+          "sha256": "260e4ff3fc493695880c90774283eb1e3d018f898fabe655bbd52dd2cbd2fcad"
+        }
+      ]
+    },
+    {
+      "name": "zbus_macros",
+      "version": "5.19.0",
+      "checksum": "2990635d09ade6df1868f72f8cac69a876a90981e8bd3c40b1be413f8dc88f40",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/z-galaxy/zbus/",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/zbus_macros/zbus_macros-5.19.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/zbus_macros-5.19.0/LICENSE",
+          "sha256": "260e4ff3fc493695880c90774283eb1e3d018f898fabe655bbd52dd2cbd2fcad"
+        }
+      ]
+    },
+    {
+      "name": "zbus_names",
+      "version": "4.3.4",
+      "checksum": "d8bf88b4a3ff53e883001e0e0115b297a9d53c31b9c1edd2bfdd853e3428624e",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/z-galaxy/zbus/",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/zbus_names/zbus_names-4.3.4.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/zbus_names-4.3.4/LICENSE",
+          "sha256": "260e4ff3fc493695880c90774283eb1e3d018f898fabe655bbd52dd2cbd2fcad"
+        }
+      ]
+    },
+    {
+      "name": "zcheapstr",
+      "version": "1.1.0",
+      "checksum": "d1afec51604565183aeb5c54c20aeab286120d4e4460f7f76e3e8bb8c0d99473",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/z-galaxy/zcheapstr/",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/zcheapstr/zcheapstr-1.1.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/zcheapstr-1.1.0/LICENSE",
+          "sha256": "59871bb1612f8a0569655c10b995636827eceab42c6578cebdc45ad2922e0142"
+        }
+      ]
+    },
+    {
+      "name": "zerofrom",
+      "version": "0.1.8",
+      "checksum": "0ec05a11813ea801ff6d75110ad09cd0824ddba17dfe17128ea0d5f68e6c5272",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/zerofrom/zerofrom-0.1.8.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/zerofrom-0.1.8/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "zerofrom-derive",
+      "version": "0.1.7",
+      "checksum": "11532158c46691caf0f2593ea8358fed6bbf68a0315e80aae9bd41fbade684a1",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/zerofrom-derive/zerofrom-derive-0.1.7.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/zerofrom-derive-0.1.7/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "zeroize",
+      "version": "1.9.0",
+      "checksum": "e13c156562582aa81c60cb29407084cdb54c4164760106ab78e6c5b0858cf64e",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "repository": "https://github.com/RustCrypto/utils",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/zeroize/zeroize-1.9.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/zeroize-1.9.0/LICENSE-MIT",
+          "sha256": "8c7516d4b27b1e495be5e38b612298b63de48d05f49cdac94f70f3cd70f8864b"
+        },
+        {
+          "file": "third-party-license-texts/zeroize-1.9.0/LICENSE-APACHE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ]
+    },
+    {
+      "name": "zerotrie",
+      "version": "0.2.4",
+      "checksum": "0f9152d31db0792fa83f70fb2f83148effb5c1f5b8c7686c3459e361d9bc20bf",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/zerotrie/zerotrie-0.2.4.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/zerotrie-0.2.4/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "zerovec",
+      "version": "0.11.6",
+      "checksum": "90f911cbc359ab6af17377d242225f4d75119aec87ea711a880987b18cd7b239",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/zerovec/zerovec-0.11.6.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/zerovec-0.11.6/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "zerovec-derive",
+      "version": "0.11.3",
+      "checksum": "625dc425cab0dca6dc3c3319506e6593dcb08a9f387ea3b284dbd52a92c40555",
+      "license": "Unicode-3.0",
+      "license_file": null,
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/zerovec-derive/zerovec-derive-0.11.3.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/zerovec-derive-0.11.3/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "zmij",
+      "version": "1.0.23",
+      "checksum": "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/dtolnay/zmij",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/zmij/zmij-1.0.23.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/zmij-1.0.23/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "zvariant",
+      "version": "5.15.0",
+      "checksum": "c1d34c27cc6cdd1f458427519dd6b8612f7b7e3f7b9a0b2355d041dda9869147",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/z-galaxy/zbus/",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/zvariant/zvariant-5.15.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/zvariant-5.15.0/LICENSE",
+          "sha256": "260e4ff3fc493695880c90774283eb1e3d018f898fabe655bbd52dd2cbd2fcad"
+        }
+      ]
+    },
+    {
+      "name": "zvariant_derive",
+      "version": "5.15.0",
+      "checksum": "864155e69b4352db0c7f374917bf45d1e0c8d17659c8b3dbf9795f3673f8c497",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/z-galaxy/zbus/",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/zvariant_derive/zvariant_derive-5.15.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/zvariant_derive-5.15.0/LICENSE",
+          "sha256": "260e4ff3fc493695880c90774283eb1e3d018f898fabe655bbd52dd2cbd2fcad"
+        }
+      ]
+    },
+    {
+      "name": "zvariant_utils",
+      "version": "4.2.0",
+      "checksum": "bad0294361a320b694a328460dc73add56c306150f5cb6bfafc44446120008a3",
+      "license": "MIT",
+      "license_file": null,
+      "repository": "https://github.com/z-galaxy/zbus/",
+      "source_evidence": "cached-registry-source",
+      "download_url": "https://static.crates.io/crates/zvariant_utils/zvariant_utils-4.2.0.crate",
+      "license_files": [
+        {
+          "file": "third-party-license-texts/zvariant_utils-4.2.0/LICENSE",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    }
+  ],
+  "notice_inventory_revision": "03J-C proposal: 303 retained files; original 299 collection plus r-efi two and two nonstandard containers; original frozen record preserved separately"
+}

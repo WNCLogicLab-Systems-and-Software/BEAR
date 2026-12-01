@@ -1,0 +1,15 @@
+[Unit]
+Description=BJARKI BEAR Runtime
+Requires=bjarki-bear.socket
+After=bjarki-bear.socket
+
+[Service]
+Type=simple
+Environment=WORKBENCH_STATE_DIR=%h/.local/state/workbenchos
+Environment=WORKBENCH_SOCKET_DIR=bjarki
+ExecStart=%h/.local/libexec/bjarki/bear/intelligence-core --service
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target

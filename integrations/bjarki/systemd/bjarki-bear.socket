@@ -1,0 +1,12 @@
+[Unit]
+Description=BJARKI BEAR Runtime Socket
+
+[Socket]
+ListenStream=%t/bjarki/bear.sock
+DirectoryMode=0700
+SocketMode=0600
+Accept=no
+RemoveOnStop=yes
+
+[Install]
+WantedBy=sockets.target
