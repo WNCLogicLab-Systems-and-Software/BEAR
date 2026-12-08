@@ -2,7 +2,13 @@
 
 *Intelligence with boundaries.*
 
-A WNC LogicLab product. A capability-governed AI execution runtime.
+B.E.A.R. is an authorization-before-execution runtime from WNC LogicLab: an
+experimental, source-available developer preview (v0.2.0-dp1-alpha.1) for
+Linux. Autonomous worker execution is disabled by a compile-time gate — no
+worker is ever launched, and no live process is ever placed inside a capsule.
+Production security and live model inference are not certified. This preview
+is for developers studying explicit authority boundaries; no production
+deployment is offered.
 
 **Source-available developer preview — v0.2.0-dp1-alpha.1.** This distribution
 contains source, synthetic fixtures and documentation, with no official
@@ -19,6 +25,33 @@ certified.
 
 *Intelligence proposes. Authority decides. The runtime enforces.* This is an
 engineering principle, not a guarantee of containment or autonomous safety.
+
+## Quickstart in 60 seconds
+
+Build first — see the [source-only quickstart](docs/release/QUICKSTART.md) —
+then run by exact path:
+
+```sh
+./target/release/bear --version
+./target/release/bear doctor --json
+./target/release/bear
+```
+
+Doctor checks prerequisites; it does not verify execution containment. Use
+disposable state with `BEAR_AI_PROVIDER=none`; the quickstart has the exact
+setup.
+
+## Limitations
+
+Workers are disabled and permission checks fail closed; the containment
+subsystem is implemented but unreachable from any production path in this
+preview. Doctor checks prerequisites only and does not verify execution
+containment. See [preview limitations](docs/KNOWN_LIMITATIONS.md),
+[trust boundaries](docs/architecture/BEAR_TRUST_BOUNDARY.md), and
+[qualification scope](docs/release/QUALIFICATION.md).
+
+Latest dependency audit: Nov 28, 2026 (cargo-audit 0.23.0). Fresh audit for
+this tree outstanding (S2-04).
 
 ## Build and explore
 
@@ -61,7 +94,10 @@ No official executable release, production deployment or support SLA is offered.
 
 Project-owned material is source-available under
 [PolyForm Noncommercial 1.0.0](LICENSE), not OSI-approved open source.
-The license text controls permitted purposes. Separate commercial licensing is
+The license text controls permitted purposes. GitHub's licence detection does
+not classify PolyForm Noncommercial 1.0.0, so the repository header shows no
+licence; the licence is stated here and in
+[licensing scope](LICENSE_STATUS.md). Separate commercial licensing is
 available only by a separately agreed grant; see
 [commercial licensing](docs/legal/COMMERCIAL_LICENSING.md).
 Third-party expression and notices retain their own terms; see [NOTICE](NOTICE),
