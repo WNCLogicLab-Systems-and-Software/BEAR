@@ -17,5 +17,7 @@ containers are preserved. Dependency archives and implementations are not vendor
 Logo images, font-derived artwork and private art provenance are withheld. No
 trademark license is implied. Textual product identification remains B.E.A.R. —
 Bounded Execution & Authorization Runtime, a WNC LogicLab product.
-Publication of an exact source export remains an explicit owner decision. No
+Publication of an exact source export remains an explicit owner decision; the
+v0.2.0-dp1-alpha.1 export was authorized by the owner and published 2026-12-01
+(commit f78b1fa6, tag v0.2.0-dp1-alpha.1). No
 legal clearance, contributor assignment or executable release follows from tests.

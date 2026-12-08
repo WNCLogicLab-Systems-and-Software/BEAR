@@ -8,8 +8,14 @@ A WNC LogicLab product. A capability-governed AI execution runtime.
 contains source, synthetic fixtures and documentation, with no official
 executables, logo images, font files or private development history. It is an
 experimental Linux runtime for developers studying explicit authority boundaries.
-Autonomous worker execution is disabled; production security and live model
-inference are not certified.
+Autonomous worker execution is disabled by a compile-time gate: worker task
+proposal and execution return a permission denial unconditionally, and the
+preserved worker implementations exist only as test-only code. The containment
+subsystem (Landlock ABI 8, AppArmor enforce-mode attestation, namespaces,
+seccomp, cgroup v2, pidfd) is implemented but unreachable from any production
+path in this preview — no worker is ever launched, so no live process is ever
+placed inside a capsule. Production security and live model inference are not
+certified.
 
 *Intelligence proposes. Authority decides. The runtime enforces.* This is an
 engineering principle, not a guarantee of containment or autonomous safety.
@@ -32,7 +38,12 @@ No system policy, AppArmor profile or optional integration is installed by build
 You can explore deterministic machine/resource commands, persistent local project
 context, structured Unix-socket requests and disabled worker boundaries without
 an AI account. Optional Ollama discovery and StateMemory integration are not
-required for standalone use. Use fresh private state; do not attach to live
+required for standalone use. Note the runtime's actual default: unless
+`BEAR_AI_PROVIDER` is set, the code default provider is Ollama at
+`http://localhost:11434` (model `qwen3.5:9b-q4_K_M`, 120 s timeout), so a bare
+build attempts loopback Ollama on first use; the documented deployments (the
+quickstart and the systemd unit) set `BEAR_AI_PROVIDER=none`, so no provider
+connection is attempted there. Use fresh private state; do not attach to live
 BJARKI, StateMemory or existing runtime state during experiments.
 
 ## Scope and limits

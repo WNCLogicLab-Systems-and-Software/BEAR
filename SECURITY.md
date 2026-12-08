@@ -4,13 +4,14 @@ B.E.A.R. is an experimental source-available developer preview. Autonomous worke
 execution is disabled. No production suitability, privileged execution containment,
 live-inference certification or response-time SLA is promised.
 
-Do not post exploitable vulnerabilities, credentials or private user data in public
-issues. Contact the owner-designated address wnclogiclab@gmail.com privately with
-a brief request for secure reporting instructions. Do not send secrets, exploit
-payloads or sensitive records through ordinary email. If a future repository has
-verified private vulnerability reporting, that channel may also be used. No such
-host setting is claimed active by this source document. The owner is the initial
-maintainer; contact availability must be confirmed before launch.
+Do not post exploitable vulnerabilities, credentials or private user data in
+public issues. Contact the owner-designated address wnclogiclab@gmail.com
+privately with a brief request for secure reporting instructions. Do not send
+secrets, exploit payloads or sensitive records through ordinary email. Private
+vulnerability reporting is enabled on the public repository (wnclogiclab/BEAR);
+prefer that channel for reports that should not travel by email. The owner is
+the initial maintainer; the contact address above is the monitored business
+mailbox.
 
 Include the affected source revision, boundary violated, prerequisites, minimal
 synthetic reproduction and impact. Never include live unrelated workstation data.

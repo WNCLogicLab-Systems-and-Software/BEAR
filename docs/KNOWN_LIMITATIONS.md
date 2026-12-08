@@ -2,10 +2,16 @@
 
 - Source only: no official executable release, installation service or production
   support promise is part of this preview. Run a local build by exact path.
-- Autonomous workers are disabled/gated. Eighteen privileged/live-host tests remain
-  ignored and NOT_RUN; source tests are not containment-execution certification.
+- Autonomous workers are disabled by a compile-time gate: worker task proposal
+  and execution return a permission denial unconditionally, and the preserved
+  worker implementations exist only as test-only code. The containment subsystem
+  (Landlock ABI 8, AppArmor enforce-mode attestation, namespaces, seccomp,
+  cgroup v2, pidfd) is implemented but unreachable from any production path — no
+  capsule is ever launched. Eighteen privileged/live-host tests remain ignored
+  and NOT_RUN; source tests are not containment-execution certification.
 - Doctor reports prerequisites, including UNVERIFIED where host checks cannot be
-  read. Do not install policy or change security just to obtain a green result.
+  read. Doctor does not verify execution containment. Do not install policy or
+  change security just to obtain a green result.
 - Direct service orderly shutdown differs from interactive Ctrl-C and SIGKILL.
   Three unclean boots can force SAFE_MODE. Preserve state/backups and use the
   explicit [recovery procedure](release/SAFE_MODE_RECOVERY.md).

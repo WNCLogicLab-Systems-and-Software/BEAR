@@ -1,9 +1,20 @@
 # Source-only developer quickstart
 
-Build using [the guide](../development/BUILD.md). No official binary download or
-PATH/service installation is part of this source-only preview. The unrelated
-Linux compilation-database tool also uses `bear`. Always invoke this build by
-its exact path, without aliases, symlinks into PATH or changes to existing units.
+Build the runtime first, using [the guide](../development/BUILD.md). No official
+binary download or PATH/service installation is part of this source-only
+preview. The unrelated Linux compilation-database tool also uses `bear`. Always
+invoke this build by its exact path, without aliases, symlinks into PATH or
+changes to existing units.
+
+From your source checkout, build before running anything:
+
+```sh
+# Directory: your B.E.A.R. source checkout
+cd /path/to/bear-source
+cargo fetch --locked
+bash tools/verify_repository.sh --offline --clippy
+cargo build --locked --offline --release --bin bear --bin bear-capsule-init
+```
 
 From your source root, create private disposable state and runtime directories:
 

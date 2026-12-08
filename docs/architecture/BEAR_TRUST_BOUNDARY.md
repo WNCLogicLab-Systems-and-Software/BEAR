@@ -1,7 +1,7 @@
 # BEAR Trust Boundary & Architecture v1
 
 **Component:** BEAR (Bounded Execution & Authorization Runtime)
-**Status:** Historical accepted authority/containment foundation through Phase 2.4D; current preview scope is recorded separately.  
+**Status:** Historical accepted authority/containment foundation through Phase 2.4D; current preview scope is recorded separately. **In the v0.2.0-dp1-alpha.1 preview, the 2.4A–2.4C chain below describes the intended design, not the currently enforced paths — see "Current enforcement status in the v0.2.0-dp1-alpha.1 preview" in §3.**
 **Current release gate:** [BEAR v0.2.0-dp1](../release/BEAR_DP1_BASELINE.md)
 
 ## 1. Core invariant
@@ -31,7 +31,7 @@ Enforcement must come from deterministic BEAR policy plus Linux primitives, not 
 +-----------------------------------------------------------------------+
 ```
 
-The diagram describes the foundational Phase 2.4A–C chain. Phase 2.4D was subsequently accepted and merged; see [the scoped qualification methodology](../release/QUALIFICATION.md). A later phase may extend the trusted core, but future components must not be described as already accepted.
+The diagram describes the foundational Phase 2.4A–C chain. Phase 2.4D was subsequently accepted and merged; see [the scoped qualification methodology](../release/QUALIFICATION.md). A later phase may extend the trusted core, but future components must not be described as already accepted. In the v0.2.0-dp1-alpha.1 preview, this chain is the intended design; its current enforcement status is stated in §3 below.
 
 ## 3. What each accepted phase proves
 
@@ -59,6 +59,32 @@ Answers:
 
 The worker does not provide authoritative PID, cgroup, unit, sandbox profile, or process-binding state. BEAR derives process evidence from the host.
 
+### Current enforcement status in the v0.2.0-dp1-alpha.1 preview
+
+The phases above describe the intended authority architecture. In the v0.2.0-dp1-alpha.1 preview, their enforcement status is:
+
+- **Phase 2.4A (authority) — implemented as a library, not wired into any
+  production path.** The capability and authorization code exists
+  (`evaluate_authorization`, the capability manager, grant and approval
+  machinery), but no production code calls it: the capability manager's
+  typed-request entry point has no callers outside the capability manager and
+  its tests, so the authorization evaluation is never reached from a production
+  path. What actually gates effects a user can reach today is operator-typed
+  action grounding for application/game launches, the single-slot
+  pending-approval checks, and Surface ingress rejection.
+- **Phase 2.4B (provenance) — implemented, same wiring limit as 2.4A.**
+  Trust-root bootstrap, Ed25519 signing keys, and session credentials exist in
+  code; they are not on any production enforcement path in this preview.
+- **Phase 2.4C (containment) — implemented, unreachable from any production
+  path.** The capsule launch entry point has no production caller: the only
+  caller is a test-only preserved worker function. The containment code itself
+  (Landlock ABI 8, AppArmor enforce-mode attestation, namespaces, seccomp,
+  cgroup v2, pidfd) is real, but no worker can be launched in this build, so no
+  live process is ever placed inside a capsule. Autonomous worker execution is
+  disabled by a compile-time gate (see the preview limitations).
+
+Do not present the 2.4A→2.4B→2.4C chain as currently enforced. Any future wiring of these phases into production paths requires separate review, qualification, and owner authorization.
+
 ## 4. Accepted Linux containment
 
 The strict profile is:
@@ -85,6 +111,8 @@ Normal stop, quarantine, lockdown, control-channel loss, shutdown, and restart r
 
 **Bubblewrap is not an accepted Phase 2.4C security dependency.**
 
+In the v0.2.0-dp1-alpha.1 preview no capsule is ever launched, so this boundary is not exercised; see the enforcement status in §3. The profile and the checks above describe the accepted containment design, not a running boundary.
+
 ## 5. Components outside BEAR authority
 
 The following may request, interpret, display, or supply bounded context but may not grant themselves machine authority:
@@ -100,7 +128,7 @@ The following may request, interpret, display, or supply bounded context but may
 
 StateMemory is provenance/history. Allied Memory is reusable knowledge. Neither is an execution authority.
 
-## 6. Current allowed interaction pattern
+## 6. Intended interaction pattern (design; not currently enforced)
 
 ```text
 Human / AI-facing client
@@ -122,6 +150,8 @@ bounded operation inside the accepted boundary
 ```
 
 No natural-language field, model confidence value, memory entry, or worker self-assertion can skip these checks.
+
+This pattern is the intended design. In the v0.2.0-dp1-alpha.1 preview it is not the enforced path: worker execution is disabled, the capability/authorization checks have no production callers, and no capsule is ever launched. What is enforced today is described in "Current enforcement status in the v0.2.0-dp1-alpha.1 preview" (§3).
 
 ## 7. Phase 2.4D boundary — historically accepted
 

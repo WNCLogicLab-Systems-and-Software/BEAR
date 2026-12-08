@@ -15,7 +15,10 @@
 - Review host settings and contribution intake using available no-cost options;
   private vulnerability reporting is optional if a working private contact exists.
 - Owner explicitly authorizes the exact public export before repository creation,
-  visibility change or initial push. Source preparation is not that authority.
+  visibility change or initial push. Source preparation is not that authority. —
+Done 2026-12-01 for this export: the owner authorized the exact export (commit
+f78b1fa6, tag v0.2.0-dp1-alpha.1) and it was published to wnclogiclab/BEAR. This
+item applies again to any future export.
 
 No LLC formation, funding, paid trademark filing, paid hosting, official binary
 release, signing or VM rerun is an engineering prerequisite for this source-only
